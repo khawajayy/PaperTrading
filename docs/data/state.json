@@ -1,8 +1,23 @@
 {
- "cash": 10154.36818897,
- "positions": {},
- "ledger_seq": 33,
- "trade_seq": 8,
+ "cash": 7105.1686217,
+ "positions": {
+  "XAUT": {
+   "trade_id": "T00009",
+   "qty": 0.8319,
+   "entry_price": 3661.6821899999995,
+   "entry_time": 1795979454.7129035,
+   "initial_stop": 3649.9417836340913,
+   "stop": 3649.9417836340913,
+   "atr": 4.696162546363275,
+   "high_water": 3661.6821899999995,
+   "entry_fee": 3.0461534138609996,
+   "entry_score": 55.2,
+   "last_price": 3660.94,
+   "last_checked_bar": 1795979700000
+  }
+ },
+ "ledger_seq": 35,
+ "trade_seq": 9,
  "peak_equity": 10246.31295132,
  "day": {
   "date": "2026-11-29",
@@ -14,7 +29,8 @@
  },
  "last_signal_bar": {
   "SOXSB": 1795575600000,
-  "PAXG": 1794268800000
+  "PAXG": 1794268800000,
+  "XAUT": 1795975200000
  },
  "started_at": "2026-11-05T06:50:59Z",
  "benchmark_start": {
@@ -29,5 +45,5 @@
   "XAUT": 4111.86,
   "PAXG": 4122.14
  },
- "last_equity": 10154.36818897
+ "last_equity": 10150.7046077
 }
