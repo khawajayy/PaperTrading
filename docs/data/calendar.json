@@ -1,10 +1,14 @@
 [
  {
-  "title": "Core PCE Price Index m/m",
-  "ts": 1795613400.0
+  "title": "Average Hourly Earnings m/m",
+  "ts": 1796391000.0
  },
  {
-  "title": "Prelim GDP q/q",
-  "ts": 1795613400.0
+  "title": "Non-Farm Employment Change",
+  "ts": 1796391000.0
+ },
+ {
+  "title": "Unemployment Rate",
+  "ts": 1796391000.0
  }
 ]
