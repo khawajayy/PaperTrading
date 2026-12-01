@@ -1,11 +1,40 @@
 {
- "cash": 10136.69879482,
- "positions": {},
- "ledger_seq": 37,
- "trade_seq": 9,
+ "cash": 7904.52719492,
+ "positions": {
+  "MUUB": {
+   "trade_id": "T00010",
+   "qty": 96.9,
+   "entry_price": 12.552539999999997,
+   "entry_time": 1796089846.6252027,
+   "initial_stop": 11.809457941046345,
+   "stop": 11.809457941046345,
+   "atr": 0.297232823581461,
+   "high_water": 12.552539999999997,
+   "entry_fee": 1.2163411259999999,
+   "entry_score": 62.6,
+   "last_price": 12.52,
+   "last_checked_bar": 1796090100000
+  },
+  "KORUB": {
+   "trade_id": "T00011",
+   "qty": 133.79,
+   "entry_price": 7.5760559999999995,
+   "entry_time": 1796089846.6252027,
+   "initial_stop": 7.138820863053789,
+   "stop": 7.138820863053789,
+   "atr": 0.17489405477848402,
+   "high_water": 7.5760559999999995,
+   "entry_fee": 1.01360053224,
+   "entry_score": 56.5,
+   "last_price": 7.56,
+   "last_checked_bar": 1796090100000
+  }
+ },
+ "ledger_seq": 41,
+ "trade_seq": 11,
  "peak_equity": 10246.31295132,
  "day": {
-  "date": "2026-11-30",
+  "date": "2026-12-01",
   "start_equity": 10136.69879482
  },
  "cooldown_until": {
@@ -16,7 +45,9 @@
  "last_signal_bar": {
   "SOXSB": 1795575600000,
   "PAXG": 1794268800000,
-  "XAUT": 1795975200000
+  "XAUT": 1795975200000,
+  "MUUB": 1796083200000,
+  "KORUB": 1796083200000
  },
  "started_at": "2026-11-05T06:50:59Z",
  "benchmark_start": {
@@ -31,5 +62,5 @@
   "XAUT": 4111.86,
   "PAXG": 4122.14
  },
- "last_equity": 10136.69879482
+ "last_equity": 10129.16759492
 }
