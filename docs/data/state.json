@@ -1,11 +1,68 @@
 {
- "cash": 9984.54062299,
- "positions": {},
- "ledger_seq": 57,
- "trade_seq": 14,
+ "cash": 4983.02874585,
+ "positions": {
+  "SNDKB": {
+   "trade_id": "T00015",
+   "qty": 15.98,
+   "entry_price": 102.53124,
+   "entry_time": 1796321085.446645,
+   "initial_stop": 96.28505649576661,
+   "stop": 96.28505649576661,
+   "atr": 2.4984734016933516,
+   "high_water": 102.53124,
+   "entry_fee": 1.6384492152,
+   "entry_score": 82.6,
+   "last_price": 102.46,
+   "last_checked_bar": 1796321100000
+  },
+  "KORUB": {
+   "trade_id": "T00016",
+   "qty": 112.47,
+   "entry_price": 8.877095999999998,
+   "entry_time": 1796321085.446645,
+   "initial_stop": 8.315106885870328,
+   "stop": 8.315106885870328,
+   "atr": 0.22479564565186802,
+   "high_water": 8.877095999999998,
+   "entry_fee": 0.9984069871199999,
+   "entry_score": 72.1,
+   "last_price": 8.86,
+   "last_checked_bar": 1796321100000
+  },
+  "MVLLB": {
+   "trade_id": "T00017",
+   "qty": 105.49,
+   "entry_price": 10.39038,
+   "entry_time": 1796321085.446645,
+   "initial_stop": 9.443912179150777,
+   "stop": 9.443912179150777,
+   "atr": 0.37858712833968955,
+   "high_water": 10.39038,
+   "entry_fee": 1.0960811862000002,
+   "entry_score": 64.4,
+   "last_price": 10.36,
+   "last_checked_bar": 1796321100000
+  },
+  "INTCB": {
+   "trade_id": "T00018",
+   "qty": 20.015,
+   "entry_price": 63.13155,
+   "entry_time": 1796321085.446645,
+   "initial_stop": 60.71573946605757,
+   "stop": 60.71573946605757,
+   "atr": 0.9663242135769695,
+   "high_water": 63.13155,
+   "entry_fee": 1.26357797325,
+   "entry_score": 62.9,
+   "last_price": 63.09,
+   "last_checked_bar": 1796321100000
+  }
+ },
+ "ledger_seq": 65,
+ "trade_seq": 18,
  "peak_equity": 10246.31295132,
  "day": {
-  "date": "2026-12-02",
+  "date": "2026-12-03",
   "start_equity": 9984.54062299
  },
  "cooldown_until": {
@@ -22,9 +79,10 @@
   "PAXG": 1794268800000,
   "XAUT": 1795975200000,
   "MUUB": 1796148000000,
-  "KORUB": 1796083200000,
-  "MVLLB": 1796148000000,
-  "INTCB": 1796148000000
+  "KORUB": 1796317200000,
+  "MVLLB": 1796317200000,
+  "INTCB": 1796317200000,
+  "SNDKB": 1796317200000
  },
  "started_at": "2026-11-05T06:50:59Z",
  "benchmark_start": {
@@ -39,5 +97,5 @@
   "XAUT": 4111.86,
   "PAXG": 4122.14
  },
- "last_equity": 9984.54062299
+ "last_equity": 9972.44649585
 }
