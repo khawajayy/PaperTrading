@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-05T01:44:22Z",
+ "generated_at": "2026-12-05T10:35:15Z",
  "started_at": "2026-11-05T06:50:59Z",
  "starting_cash": 10000,
  "cash": 9654.29,
@@ -9,7 +9,7 @@
   "return_pct": -3.46,
   "max_drawdown_pct": -5.78,
   "sharpe": -3.46,
-  "benchmark_return_pct": -30.22,
+  "benchmark_return_pct": -29.4,
   "days": 31
  },
  "trade_stats": {
@@ -82,31 +82,107 @@
    "name": "Direxion Semiconductor Bear 3X",
    "leverage": 3,
    "group": "semis_short",
-   "price": 49.41,
-   "change_24h_pct": 29.068,
-   "spread_pct": 0.04,
-   "quote_volume": 19500826,
+   "price": 47.415,
+   "change_24h_pct": 6.991,
+   "spread_pct": 0.021,
+   "quote_volume": 15743252,
    "premium_pct": null,
-   "final": 65.4,
-   "tech": 66.0,
-   "news": 10.6,
-   "macro": -11.2,
-   "rsi": 68.8,
-   "adx": 27.2,
-   "atr_pct": 2.87,
-   "vol_ratio": 1.31,
+   "final": 36.0,
+   "tech": 23.4,
+   "news": 11.9,
+   "macro": 0.7,
+   "rsi": 54.4,
+   "adx": 20.6,
+   "atr_pct": 2.41,
+   "vol_ratio": 0.68,
    "points": {
     "trend_1h": 12,
     "trend_4h": -12,
     "trend_1d": 12,
-    "rsi": 4,
-    "macd_sign": 8,
-    "macd_slope": 6,
+    "rsi": 12,
+    "macd_sign": -8,
+    "macd_slope": -6,
     "adx": 12,
-    "breakout": 10,
-    "volume": 10
+    "breakout": 0,
+    "volume": 0
    },
    "gates": [
+    "score 36.0 is below 55",
+    "US market closed for the weekend"
+   ],
+   "error": null,
+   "action": null,
+   "held": false
+  },
+  {
+   "symbol": "SNXXB",
+   "name": "Tradr 2X Long Sandisk",
+   "leverage": 2,
+   "group": "semis_long",
+   "price": 2.585,
+   "change_24h_pct": 7.469,
+   "spread_pct": 0.386,
+   "quote_volume": 9632754,
+   "premium_pct": null,
+   "final": 23.3,
+   "tech": 23.4,
+   "news": 0.6,
+   "macro": -0.7,
+   "rsi": 53.7,
+   "adx": 21.3,
+   "atr_pct": 4.0,
+   "vol_ratio": 0.24,
+   "points": {
+    "trend_1h": 12,
+    "trend_4h": 12,
+    "trend_1d": -12,
+    "rsi": 12,
+    "macd_sign": -8,
+    "macd_slope": -6,
+    "adx": 12,
+    "breakout": 0,
+    "volume": 0
+   },
+   "gates": [
+    "score 23.3 is below 55",
+    "spread 0.39% too wide",
+    "US market closed for the weekend"
+   ],
+   "error": null,
+   "action": null,
+   "held": false
+  },
+  {
+   "symbol": "SNDKB",
+   "name": "Sandisk",
+   "leverage": 1,
+   "group": "semis_long",
+   "price": 100.305,
+   "change_24h_pct": 3.54,
+   "spread_pct": 0.01,
+   "quote_volume": 17089469,
+   "premium_pct": null,
+   "final": 23.3,
+   "tech": 23.4,
+   "news": 0.6,
+   "macro": -0.7,
+   "rsi": 54.1,
+   "adx": 20.7,
+   "atr_pct": 1.99,
+   "vol_ratio": 0.12,
+   "points": {
+    "trend_1h": 12,
+    "trend_4h": 12,
+    "trend_1d": -12,
+    "rsi": 12,
+    "macd_sign": -8,
+    "macd_slope": -6,
+    "adx": 12,
+    "breakout": 0,
+    "volume": 0
+   },
+   "gates": [
+    "score 23.3 is below 55",
     "US market closed for the weekend"
    ],
    "error": null,
@@ -118,69 +194,32 @@
    "name": "Paxos Gold",
    "leverage": 1,
    "group": "gold",
-   "price": 3766.9849999999997,
-   "change_24h_pct": 1.337,
+   "price": 3757.875,
+   "change_24h_pct": 3.553,
    "spread_pct": 0.0,
-   "quote_volume": 38608819,
+   "quote_volume": 39687896,
    "premium_pct": null,
-   "final": 37.7,
-   "tech": 51.1,
-   "news": 1.6,
+   "final": 12.7,
+   "tech": 23.4,
+   "news": 4.3,
    "macro": -15.0,
-   "rsi": 64.8,
-   "adx": 31.2,
-   "atr_pct": 0.7,
-   "vol_ratio": 2.46,
+   "rsi": 60.4,
+   "adx": 24.2,
+   "atr_pct": 0.46,
+   "vol_ratio": 0.13,
    "points": {
     "trend_1h": 12,
     "trend_4h": 12,
     "trend_1d": -12,
     "rsi": 12,
-    "macd_sign": 8,
-    "macd_slope": -6,
-    "adx": 12,
-    "breakout": 0,
-    "volume": 10
-   },
-   "gates": [
-    "score 37.7 is below 55"
-   ],
-   "error": null,
-   "action": null,
-   "held": false
-  },
-  {
-   "symbol": "SNDKB",
-   "name": "Sandisk",
-   "leverage": 1,
-   "group": "semis_long",
-   "price": 98.685,
-   "change_24h_pct": -6.818,
-   "spread_pct": 0.01,
-   "quote_volume": 20687411,
-   "premium_pct": null,
-   "final": 35.1,
-   "tech": 21.3,
-   "news": 2.6,
-   "macro": 11.2,
-   "rsi": 47.5,
-   "adx": 24.0,
-   "atr_pct": 2.87,
-   "vol_ratio": 1.71,
-   "points": {
-    "trend_1h": 12,
-    "trend_4h": 12,
-    "trend_1d": -12,
-    "rsi": 0,
     "macd_sign": -8,
     "macd_slope": -6,
     "adx": 12,
     "breakout": 0,
-    "volume": 10
+    "volume": 0
    },
    "gates": [
-    "score 35.1 is below 55",
-    "US market closed for the weekend"
+    "score 12.7 is below 55"
    ],
    "error": null,
    "action": null,
@@ -191,69 +230,68 @@
    "name": "Tether Gold",
    "leverage": 1,
    "group": "gold",
-   "price": 3761.075,
-   "change_24h_pct": 1.176,
+   "price": 3756.005,
+   "change_24h_pct": 3.453,
    "spread_pct": 0.0,
-   "quote_volume": 39280557,
+   "quote_volume": 39590742,
    "premium_pct": null,
-   "final": 27.0,
-   "tech": 40.4,
-   "news": 1.6,
+   "final": -0.1,
+   "tech": 10.6,
+   "news": 4.3,
    "macro": -15.0,
-   "rsi": 64.0,
-   "adx": 30.6,
-   "atr_pct": 0.63,
-   "vol_ratio": 1.23,
+   "rsi": 59.8,
+   "adx": 19.5,
+   "atr_pct": 0.41,
+   "vol_ratio": 0.14,
    "points": {
     "trend_1h": 12,
     "trend_4h": 12,
     "trend_1d": -12,
     "rsi": 12,
-    "macd_sign": 8,
+    "macd_sign": -8,
     "macd_slope": -6,
-    "adx": 12,
+    "adx": 0,
     "breakout": 0,
     "volume": 0
    },
    "gates": [
-    "score 27.0 is below 55"
+    "score -0.1 is below 55"
    ],
    "error": null,
    "action": null,
    "held": false
   },
   {
-   "symbol": "SNXXB",
-   "name": "Tradr 2X Long Sandisk",
+   "symbol": "MVLLB",
+   "name": "GraniteShares 2X Long Marvell",
    "leverage": 2,
    "group": "semis_long",
-   "price": 2.505,
-   "change_24h_pct": -13.194,
-   "spread_pct": 0.398,
-   "quote_volume": 10815576,
+   "price": 8.705,
+   "change_24h_pct": -4.84,
+   "spread_pct": 0.115,
+   "quote_volume": 868006,
    "premium_pct": null,
-   "final": 24.4,
-   "tech": 10.6,
-   "news": 2.6,
-   "macro": 11.2,
-   "rsi": 46.7,
-   "adx": 23.7,
-   "atr_pct": 5.79,
-   "vol_ratio": 0.37,
+   "final": -12.9,
+   "tech": -10.6,
+   "news": -1.6,
+   "macro": -0.7,
+   "rsi": 45.5,
+   "adx": 15.5,
+   "atr_pct": 2.34,
+   "vol_ratio": 0.26,
    "points": {
-    "trend_1h": 12,
+    "trend_1h": -12,
     "trend_4h": 12,
     "trend_1d": -12,
     "rsi": 0,
-    "macd_sign": -8,
+    "macd_sign": 8,
     "macd_slope": -6,
-    "adx": 12,
+    "adx": 0,
     "breakout": 0,
     "volume": 0
    },
    "gates": [
-    "score 24.4 is below 55",
-    "spread 0.40% too wide",
+    "score -12.9 is below 55",
     "US market closed for the weekend"
    ],
    "error": null,
@@ -265,32 +303,32 @@
    "name": "Direxion Micron Bull 2X",
    "leverage": 2,
    "group": "semis_long",
-   "price": 12.715,
-   "change_24h_pct": -17.403,
-   "spread_pct": 0.079,
-   "quote_volume": 1821357,
+   "price": 13.155000000000001,
+   "change_24h_pct": -3.883,
+   "spread_pct": 0.228,
+   "quote_volume": 1542927,
    "premium_pct": null,
-   "final": -32.0,
-   "tech": -42.6,
-   "news": -0.6,
-   "macro": 11.2,
-   "rsi": 39.1,
-   "adx": 13.7,
-   "atr_pct": 3.48,
-   "vol_ratio": 1.25,
+   "final": -19.4,
+   "tech": -17.0,
+   "news": -1.7,
+   "macro": -0.7,
+   "rsi": 49.2,
+   "adx": 11.3,
+   "atr_pct": 2.47,
+   "vol_ratio": 0.07,
    "points": {
     "trend_1h": -12,
     "trend_4h": 12,
     "trend_1d": -12,
-    "rsi": -8,
-    "macd_sign": -8,
+    "rsi": 0,
+    "macd_sign": 8,
     "macd_slope": -6,
     "adx": -6,
     "breakout": 0,
     "volume": 0
    },
    "gates": [
-    "score -32.0 is below 55",
+    "score -19.4 is below 55",
     "US market closed for the weekend"
    ],
    "error": null,
@@ -302,32 +340,32 @@
    "name": "Direxion South Korea Bull 3X",
    "leverage": 3,
    "group": "korea",
-   "price": 6.995,
-   "change_24h_pct": -24.104,
-   "spread_pct": 0.143,
-   "quote_volume": 46131003,
+   "price": 7.155,
+   "change_24h_pct": -4.15,
+   "spread_pct": 0.14,
+   "quote_volume": 27808588,
    "premium_pct": null,
-   "final": -67.7,
-   "tech": -78.7,
-   "news": -0.2,
-   "macro": 11.2,
-   "rsi": 32.8,
-   "adx": 27.3,
-   "atr_pct": 4.57,
-   "vol_ratio": 0.32,
+   "final": -34.8,
+   "tech": -31.9,
+   "news": -2.2,
+   "macro": -0.7,
+   "rsi": 42.8,
+   "adx": 26.1,
+   "atr_pct": 3.07,
+   "vol_ratio": 0.09,
    "points": {
     "trend_1h": -12,
-    "trend_4h": -12,
+    "trend_4h": 12,
     "trend_1d": -12,
-    "rsi": -12,
-    "macd_sign": -8,
+    "rsi": -8,
+    "macd_sign": 8,
     "macd_slope": -6,
     "adx": -12,
     "breakout": 0,
     "volume": 0
    },
    "gates": [
-    "score -67.7 is below 55",
+    "score -34.8 is below 55",
     "US market closed for the weekend"
    ],
    "error": null,
@@ -339,70 +377,33 @@
    "name": "Direxion Semiconductor Bull 3X",
    "leverage": 3,
    "group": "semis_long",
-   "price": 35.845,
-   "change_24h_pct": -25.996,
-   "spread_pct": 0.028,
-   "quote_volume": 72897535,
+   "price": 37.545,
+   "change_24h_pct": -8.366,
+   "spread_pct": 0.027,
+   "quote_volume": 61347721,
    "premium_pct": null,
-   "final": -78.1,
-   "tech": -78.7,
-   "news": -10.6,
-   "macro": 11.2,
-   "rsi": 32.3,
-   "adx": 29.7,
-   "atr_pct": 4.39,
-   "vol_ratio": 0.51,
+   "final": -57.3,
+   "tech": -44.7,
+   "news": -11.9,
+   "macro": -0.7,
+   "rsi": 43.8,
+   "adx": 23.9,
+   "atr_pct": 3.03,
+   "vol_ratio": 0.1,
    "points": {
     "trend_1h": -12,
     "trend_4h": -12,
     "trend_1d": -12,
-    "rsi": -12,
-    "macd_sign": -8,
-    "macd_slope": -6,
+    "rsi": -8,
+    "macd_sign": 8,
+    "macd_slope": 6,
     "adx": -12,
     "breakout": 0,
     "volume": 0
    },
    "gates": [
-    "score -78.1 is below 55",
+    "score -57.3 is below 55",
     "high-impact bad news",
-    "US market closed for the weekend"
-   ],
-   "error": null,
-   "action": null,
-   "held": false
-  },
-  {
-   "symbol": "MVLLB",
-   "name": "GraniteShares 2X Long Marvell",
-   "leverage": 2,
-   "group": "semis_long",
-   "price": 8.434999999999999,
-   "change_24h_pct": -19.503,
-   "spread_pct": 0.118,
-   "quote_volume": 1016717,
-   "premium_pct": null,
-   "final": -80.3,
-   "tech": -89.4,
-   "news": -2.1,
-   "macro": 11.2,
-   "rsi": 33.6,
-   "adx": 20.3,
-   "atr_pct": 3.56,
-   "vol_ratio": 0.6,
-   "points": {
-    "trend_1h": -12,
-    "trend_4h": -12,
-    "trend_1d": -12,
-    "rsi": -12,
-    "macd_sign": -8,
-    "macd_slope": -6,
-    "adx": -12,
-    "breakout": -10,
-    "volume": 0
-   },
-   "gates": [
-    "score -80.3 is below 55",
     "US market closed for the weekend"
    ],
    "error": null,
@@ -414,32 +415,32 @@
    "name": "Intel",
    "leverage": 1,
    "group": "semis_long",
-   "price": 56.715,
-   "change_24h_pct": -10.393,
+   "price": 57.114999999999995,
+   "change_24h_pct": -5.053,
    "spread_pct": 0.018,
-   "quote_volume": 7356348,
+   "quote_volume": 6127609,
    "premium_pct": null,
-   "final": -88.0,
-   "tech": -89.4,
-   "news": -9.8,
-   "macro": 11.2,
-   "rsi": 32.2,
-   "adx": 25.9,
-   "atr_pct": 1.64,
-   "vol_ratio": 1.43,
+   "final": -66.1,
+   "tech": -57.4,
+   "news": -8.0,
+   "macro": -0.7,
+   "rsi": 39.9,
+   "adx": 25.7,
+   "atr_pct": 1.17,
+   "vol_ratio": 0.31,
    "points": {
     "trend_1h": -12,
     "trend_4h": -12,
     "trend_1d": -12,
-    "rsi": -12,
-    "macd_sign": -8,
+    "rsi": -8,
+    "macd_sign": 8,
     "macd_slope": -6,
     "adx": -12,
     "breakout": 0,
-    "volume": -10
+    "volume": 0
    },
    "gates": [
-    "score -88.0 is below 55",
+    "score -66.1 is below 55",
     "US market closed for the weekend"
    ],
    "error": null,
@@ -457,9 +458,9 @@
   },
   "dxy": {
    "symbol": "DX-Y.NYB",
-   "last": 104.945,
-   "ma20": 103.701,
-   "chg_5d_pct": 0.9
+   "last": 104.9,
+   "ma20": 103.699,
+   "chg_5d_pct": 0.86
   },
   "us10y": {
    "symbol": "^TNX",
@@ -469,9 +470,9 @@
   },
   "smh": {
    "symbol": "SMH",
-   "last": 469.17,
-   "ma20": 459.882,
-   "chg_5d_pct": 11.06
+   "last": 440.79,
+   "ma20": 459.535,
+   "chg_5d_pct": 0.17
   }
  },
  "calendar": [],
@@ -481,15 +482,36 @@
  },
  "news": {
   "semis": {
-   "sentiment": -0.705,
-   "count": 123,
+   "sentiment": -0.793,
+   "count": 126,
    "veto": true,
    "top": [
+    {
+     "title": "Dow Falls 400 Points as Nvidia Plunges 8% and Nasdaq Drops 2.4% Amid Renewed AI Sell-Off and Growing Concerns Over Technology Stock Valuations",
+     "link": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxOeFNmRWVEX2VIUU9zWDVIbU9CNE45MkM3SFhZV01tSThzUkFuZW5kYUhDOFFiNTNoUFFyLWNwckVGWElrS09MS2ZOS3RhRE9GbEpWVmE4VE5wOG5Nd0R1bDVXM2RDMGdjZkQtUGZrWHhTdjdual9DNHZnb3dubDB5U3BwSXRUcGlQakk1UVlWdDZ1VkRMWHEwZ3ZvR3E4QXZhMDU2SmtRRGtVQ0hCZC11NWJZN2dhME9uUHJPQjBCQ3BpVUFGcnRNT3kzblZRMmFVWW1FaGxubmlCUG9TSTVuYk5wZHJxTDZwRHh4Y2RBenI3VkR0b252ODBzVGp4VzhnYU1lb1JFX0t6Y25lbWVUblNZcEE0cTVtR3pKSmJ5U1pOUkQxdjExYg?oc=5",
+     "source": "Kotak Neo",
+     "ts": 1796451363.0,
+     "score": -7.0
+    },
+    {
+     "title": "Nvidia 10-Q Delay Sinks Chip Stocks as S&P 500, Nasdaq Retreat; Bitcoin Slumps on Quantum Fears",
+     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE8xM3h3dmJuemFCZ05tTUd2YnlscXcyQ1p4dTFSaFNraGRnRDlja1BTVFZ2bmFEM3dBTEk3Z0MyV0hiOFAtQzkyMW5VVGloSkR6Sk5HMUpEMVRGbEYwRFNvX0xiVEtOYkVLZkh5b1pEa2tyRkZUcXc?oc=5",
+     "source": "BigGo Finance",
+     "ts": 1796427300.0,
+     "score": -4.0
+    },
     {
      "title": "SSE Composite Falls 1.24% to 3,618.69 as AI Chip Rout Sweeps Shanghai; ChiNext Plunges 4.5%",
      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPRmlQYnFCcEUwRjJJanhVUFpVTHB6TW0yeFVaX1ZWb0dqTUFRdjFZeUwyNWNpQWM5T2xYVUViNkZKTWxBR2xqNGlqUU8yZ2ZXQVViRkk3bXczcHdKY1J2S3N4ZWQ2ZC1GaG9GQ3JqLTA0RjA5dkRFLTB0R2xZWWN6Y0ZmamkzeUFGc3lnWXlBNDlDakI0X0pwR3k2OWIwajBEY2hDLS11enBSR05WVFdXc09NLUxydmNTd2tZ?oc=5",
      "source": "BBN Times",
-     "ts": 1796425306.0,
+     "ts": 1796425309.0,
+     "score": -4.0
+    },
+    {
+     "title": "Nvidia Quarterly Filing Reportedly Delayed; Philadelphia Semiconductor Index Plunges 6.4% in a Single Day as TSMC ADR Falls Below $360",
+     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5rd2RCVWRiaGhlYTFTZlM4eEYxMkZoZzNNdHU3cTMyVmhEZG5qTmNtUVFQM2p6RmdiM1JvYnBfMGczWm4tNlRoQ1laSU1fMWZCN1dVZWZ1NGhMcEdPX2l6V3hqUUN6ZW44V25DUTYxY3pNMVkzb3c?oc=5",
+     "source": "BigGo Finance",
+     "ts": 1796423700.0,
      "score": -4.0
     },
     {
@@ -500,38 +522,17 @@
      "score": -4.0
     },
     {
-     "title": "US Stocks Open Mixed: Nasdaq Falls 1.57% as Nvidia Plunges Over 7%, Dragging Down Chip Stocks",
-     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE8xQUQwNHptZGlpQXpCUHNyR3pWX1pQT01wdFFNbm5CWjMzRFpSS2dMV0xXdFRUcUNlN1R2ZEs5TE00QVdtaFhubHR4RHF3MjBoRlVIX09JLWxjZUYwZm1SNXllTzN5dTVnNUQ2MDZSbEUxVUhTcnc?oc=5",
-     "source": "BigGo Finance",
-     "ts": 1796401500.0,
+     "title": "Nasdaq falls 2.4% as Nvidia plunges 8% on delayed filing report",
+     "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPVERJT0FyVlNyXzJPMEs3d0JpTjNiUVdNR0xmendoOW1jcVBGcEJtaG9rc2s1ZVUxSHZtd3RfX1hhVno2SHNsYWkzZkpvZDRWODMySU9JbWc1Q0xab0Eydm5qb21pdFBsTkx2d0ZzVjFlNVpLXzdQemtXNUdjYl9wdGpXZERtREFQTzUwT0N0V0R5U0RRbHFoVE42bnFhck15NnFtV0E4STVRNGpqSmQ2RkF6X0JMbERObnc?oc=5",
+     "source": "TradingView",
+     "ts": 1796419201.0,
      "score": -4.0
-    },
-    {
-     "title": "US Stocks Diverge: Dow Ends Seven-Day Winning Streak, Semiconductor Index Surges Nearly 4%, Lattice Semiconductor Jumps 18%",
-     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1VQWZuRld4MEpyMUpxbWtHMDBtMngyVDdsZ1d6elA2TUxrSWN4emRYSHRIbXFRbzJFeElwOTRTUTZqdmFkT0FKTlFhT1lfVHhocmt3WUZ5NmVNWWE0dmpYdnAtUVRXd1F1bFZlbnhQMGNfMlBvOVE?oc=5",
-     "source": "BigGo Finance",
-     "ts": 1796352900.0,
-     "score": 4.0
-    },
-    {
-     "title": "Taiwan Stock Index Plunges Over 1,000 Points as US Chip Export Concerns Drag TSMC and Other Tech Stocks",
-     "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxORjFrUkJ5NGpvWjEwNmZUWmVyWHlITTRucUk3WWpsT2Q4LTJiQ25Yb0NpSnF4Z1doTkxCV1Q1RTN6VHhCTmtBU2UxY0JuVzlZdFMybkl3X2szMk5FcW5BcDIyYlZ3THl4MFRrR3pHbEVpQjZTSlZSa3J1ZDBwQnYyNXlFdVhrRlZQOHVLY1NRekRVeWVtbWR2Z0Q1MnYyNGt5d0hlQlBqbjc0dG8wSlRINHJMX294QjRKdGNUTGhCZVYycUdjX3ZpSDJWSFNSTllYYzIyRjBlWWY4dw?oc=5",
-     "source": "Kotak Neo",
-     "ts": 1796383249.0,
-     "score": -3.0
-    },
-    {
-     "title": "The Nasdaq 100 had its worst day in two weeks. Nvidia led the sell-off in U.S. stocks",
-     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPcERib1N1dk1jN1hFX3E0RmtudVRjWFFzUDR5cnhHLXBSRTJkeWdiWmtDajlDRmJUbU00VjJOUy1NLU8tNWtDYk1LdGhZUUpiaWJrUjZGWEtZUmhWTkFrUUc0ZDRDTHU0NXdJdDZOTkZEOEZBdWw4MXlfekpBN1czeHloMUpneHNVeHBVVjdERVdpVWotN1FDS2ZOTE5FRFRoR1lYQTlSdGcyclp5bGJOcmVIM3JKZw?oc=5",
-     "source": "Oninvest",
-     "ts": 1796420793.0,
-     "score": -2.0
     }
    ]
   },
   "sandisk": {
-   "sentiment": 0.521,
-   "count": 87,
+   "sentiment": 0.369,
+   "count": 85,
    "veto": false,
    "top": [
     {
@@ -563,24 +564,24 @@
      "score": 3.0
     },
     {
-     "title": "SanDisk Plunges 70% From Peak \u2014 Wall Street Sees Room for a 25% Technical Rebound",
-     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9Dcjc3YmdIYTk3a2NTN2JWd2pqa24xV3d6cG01elJPYmhzNlJITDRxSUF5WVFld3BuLW5qYTdCTG8wQTNEdHVUckJOTHJIT3g0Y256ZTNGZ1VCSXBzdGtMc0d4MUFkazJ4SndyaXZGOHlFcDJ2aWc?oc=5",
-     "source": "BigGo Finance",
-     "ts": 1796264760.0,
-     "score": -3.0
-    },
-    {
      "title": "Sandisk Rallies 43% In Six Sessions, But The Chart Is Still Broken - TalkMarkets",
      "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1oMWdQMUhHRTZTOXoxTURjOFpmUm5RQ01ValhLWThneXBRQkRkMHhGREhKcFJOSmVFRVlN?oc=5",
      "source": "Howl.Link",
      "ts": 1796416920.0,
      "score": 2.0
+    },
+    {
+     "title": "SanDisk Shares Rally 11% As AI Storage Demand Rises And NAND Supply Constraints Support Growth Outlook",
+     "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxORHJVZ0YySERxNkw4Ylk1ZmQ4UEtUdE0yaC1SS1lIYUtzbzdVcE9ERHh6TXhjSGhJRlktWHZrVHRIUEFnSTM5MS1uMnhOcDRTWkpnVUkwUHJPX281aDNDdGlnZlhJZXpkUmVDUld0UlV2S1dnLWF0dUdxSVZ4dEJrUXBUUUctYTZNVDFBZEZDZHRsYUtwdjhHdVYza043RU9qZkxQVGFKMnlpT3paZjVFMEE5M2FNamNpNlFzX1Jn?oc=5",
+     "source": "Kotak Neo",
+     "ts": 1796366055.0,
+     "score": 2.0
     }
    ]
   },
   "marvell": {
-   "sentiment": 0.085,
-   "count": 30,
+   "sentiment": 0.17,
+   "count": 32,
    "veto": false,
    "top": [
     {
@@ -598,11 +599,18 @@
      "score": -2.0
     },
     {
-     "title": "Marvell Rallies 6% as Chip Stocks Rebound During Huang\u2019s Senate Testimony; Arm and Applied Materials Gain 5%",
-     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQRDZQSDZIcUJlQ1BEYmZEd3UwSUlTMjVfNEk2Snh4dHduNUU0LWQ1YzlIWlBVRFd6VGlnMDNjTkwxekV0WWtmWGdaSlpfMUs3cU9JM1dYVlBTaGFZRE9aN2RxdFNISTRBZlU5SWM3WWNpZENyMlZnOUFfS29EWnZ5YktfeE9xOFZLRzFENHJRU2lET3NkYmVaSkRR?oc=5",
-     "source": "Yahoo Finance",
-     "ts": 1796316791.0,
+     "title": "Marvell Rallies 6% as Chip Stocks Rebound During Huang's Senate Testimony; Arm and Applied Materials Gain 5%",
+     "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNbnE0Zml2VWktcWlraS1UeDcxT21vQnZOMUV3dVZRekZVOVZYdkVQZlowaERMb0xEdmIyYm1YZjhYcmdOaHVrU1g0VkM2cjJxTnFPanREcjVlOHBCS2gzR0gwWDg1TkVib1QxTGZ1QzdkZGppdU01TWkyMk42dzlfZ2VqOThBSXZwTDA4S05QV2tCQ09SaVdKODhnRzdyNkJ1aVBGZkhRMDMxcE5xMDljZERnRURjWjFkd2Y2TXd1Xy1JQW1ta0tkYzJfUzFld0hReGtGSEhKbkNBajlYQ2N6TVp3?oc=5",
+     "source": "24/7 Wall St.",
+     "ts": 1796316780.0,
      "score": 2.0
+    },
+    {
+     "title": "Lumentum stock gains as Marvell advances transaction filing",
+     "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQVVZyVVJsSzNqb1FsMkFYQVJRRl9vYmhwT09oQklqdk4yNmdvZG1MaXRIcmhIUFlJTzJFNGJwR0RGWENkX0p4QjA4c3E5b01RY1ppX0IySHhJWW01R01nN01YSHVUaG1PaFpWMFNMcHh0aGV0QTJPZFhxVDJfc1dqaHFLR2U1ZjllWUVEZV8zQW53WUhMaG4tVS1NOUd0MUVpcEE1bl9ybWFaMVRCd19xRElFeHZaSE85UnBYRWFVSQ?oc=5",
+     "source": "AD HOC NEWS",
+     "ts": 1796465643.0,
+     "score": 1.0
     },
     {
      "title": "Marvell Technology Stock Climbs 23% On A 5-Day Winning Streak",
@@ -617,19 +625,12 @@
      "source": "TIKR.com",
      "ts": 1796343075.0,
      "score": 1.0
-    },
-    {
-     "title": "Marvell 's 22% Month Long Down Turn: This Wall Street Investment Bank Remains Resolute That 125% Gains Will Come Even After Earnings and All-Stock Lumentum Deal",
-     "link": "https://news.google.com/rss/articles/CBMipwJBVV95cUxNa09rTHJyYVRuWVF5QUs5U0pIMV9jV1A2aWRPRXZ1c0tnTzFVUE5rQ1l5OTloemhfWDRXbjQxcmlyaVNjWGxYTDZsdVlrazhxOU9YQ0tiTERsM0tmWHdrb2pVZUk3V05sbzMyMGltN2Y3b3V2MjNndGZQbC15aFZZdHVsNXFnRDIyeGhzQlpfVHJBVDVXVkF4WTQtaEZGdWxncDl5NG85V0kwc2dQNU1aZHFtZG5SSFI4XzhEOE9fcEV2MlVfYnNFRzRFVnd6YzNJVWZvQkFoTS0wZHNaNTZleXlYWE1UX2dpS2o0VXQzRENUS3FOOXpiRGFobGZ0LUUzN2pzWjh0Z0hhX2lGcDFUdUxIcFFyZER1Nlh1SmNJRTAwZHRSSUU0?oc=5",
-     "source": "24/7 Wall St.",
-     "ts": 1796319900.0,
-     "score": 1.0
     }
    ]
   },
   "micron": {
-   "sentiment": 0.225,
-   "count": 84,
+   "sentiment": 0.155,
+   "count": 92,
    "veto": false,
    "top": [
     {
@@ -647,6 +648,20 @@
      "score": 3.0
     },
     {
+     "title": "Micron stock climbs after Goldman Sachs upgrade to Buy",
+     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOQzFCSVdBUldWdTVLOVFsWWpwRDcyVUhZOTNEYnlDT2VDU09DeHRxaGtfWEtoeXl4VE5wZUNnZ1ZSMVZaS3pwNHU4eUJFaURTTjBiSkJZcTlxc1RKOVFWc1BrR2IwNDRRNlBmQll2VXpfQThwWkVBR0Z0MnhxQmhPZTVnQkRSQ1NLaG5JaHdtRDJleFN2MVFyZkRDc3BzcnNpRXFVM3R3dElJXzRS?oc=5",
+     "source": "StreetInsider",
+     "ts": 1796311424.0,
+     "score": 3.0
+    },
+    {
+     "title": "Goldman upgraded Micron to buy but cut its targ...",
+     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNcjZtdTJReTl1VDVaV1NXcWZIQjdMbW5ta0tmOUx2NkhlUGFmZjVaVjdHaDZuLXY4a1VFU3pabjJqNWg3ekpWS1h5TXB3TmdwcUVReXdOd3NiMTliVE54dWNFUi1VdzZhRnVmVE1WN2t5NzFYMmNfQkktTF9EQ2NoQ0Z0MEcyWWE5TGlRRlRwUTZUUU5md1htY3VCVkxIelRm?oc=5",
+     "source": "Pluang",
+     "ts": 1796418774.0,
+     "score": 2.0
+    },
+    {
      "title": "Micron Bulls Push Stock Toward $720 Call Wall After OpenAI Sell-Off: Options Chatter",
      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQQ0hITmk5TlZXeGNXU3BVeWhsWWhtNzRiOXEyRmNEVmdSNXlnZXNnZlhyc2ozckIwUThkTUVTbnVhY3MwSFNNT0xybFN3TWNuUTdGcmVUWlZQNUZMYmo3ZHFrYXlvZngzRWlaZmZLOGFTeXBJSGpMbVRWYXdLdzViOGNDai10Sy1wSHFqOHkwWW0xR3U0a0R5RFVTREcyT29id0NpemcwdEJZUU9iTnY0Qg?oc=5",
      "source": "Moomoo",
@@ -654,31 +669,17 @@
      "score": -2.0
     },
     {
-     "title": "Micron Stock Gets Stunning Upgrade at Goldman Sachs",
-     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPcVJXNWFuVzA2UGNGeEtOOUNMOHNvNDZpdDhtVk1zV19Oekdhc3pVbzFVV3dDLUZiM1pjQXA2NzJ4UExxRkI0SS1CZkVlVzRPeGtTdWdISHBfdS1GS1NtVld4d2k4LXpKZk55b1J5Y3FnWURfd1hrU3FxQzhyQ1VxSFdKeG1ZaE5xYjlobmVEdlhncUNhUGNmNEQtMWtPbWxkd2Z2blp3VTJfWkVibVN2LQ?oc=5",
-     "source": "TradingView",
-     "ts": 1796385736.0,
-     "score": 2.0
-    },
-    {
-     "title": "Jim Cramer Picks Micron Over SK Hynix as Both Rise 5%; SanDisk Surges 11%",
-     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNXzhlOUNVeVNsNzNocjBjTjVwZ2ZIVkVGUW5NbXVKbjQtS2NiMmtRNDljbXBZcHRveEdUM2lpeUVqN0V0TjRWOHQ0TzNQa3ZnN082SGVCT3hwc2FFYTgydFJUTzZvaVk1ajdxdV9wRXVtdzc0OVFhVEtWZjB2SUlOUXh3alRRUXNPaHNvT3BFVTU3N1RVX3pOOQ?oc=5",
+     "title": "Micron Sinks 6% as Report of OpenAI Sales Shortfall Revives AI Spending Fears",
+     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQY183QmJrMjhLbm8wTmNfLTJGWVYxWjZYbkNLTnlQMmloVkJWWnRnX3RPa1FacURtN3o3QVBXNkZnemVEZ2dLcmVFWks0VlNmZ1FENEJSR0Vaam9RQl9TMXdSanpwZEl4UG5yZk5IQVRkTmNVU2ZQUVlHMGxzMTBSS2FQTVNTalBlclNTS0dZNFBrMmF6bVkyYw?oc=5",
      "source": "Yahoo Finance",
-     "ts": 1796328689.0,
-     "score": 2.0
-    },
-    {
-     "title": "Micron Stock Gets an Upgrade From Goldman. Why the Memory Boom Will Roll On.",
-     "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBPUzJnU0RvMVhTSi1EeGZ4WE5aVmdfQy1XX2U1Q3Z6M2FDSGozUlc4NVctVWVNc3pGcVlhQlFXcWVuM252RTNqUDBUSXJEN3VGRlZhdUF4ZDhBb2FFTC1GeEVBeE5VRl9FOTBQR1pHUXI3ZUk0ZmxZ?oc=5",
-     "source": "Barron's",
-     "ts": 1796324760.0,
-     "score": 2.0
+     "ts": 1796399133.0,
+     "score": -2.0
     }
    ]
   },
   "intel": {
-   "sentiment": -0.636,
-   "count": 71,
+   "sentiment": -0.432,
+   "count": 66,
    "veto": false,
    "top": [
     {
@@ -711,8 +712,8 @@
     },
     {
      "title": "Intel shares fall as OpenAI revenue concerns trigger semiconductor sell-off",
-     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOR2NBSU9UaERuWHJKMHNwdjlFRl9aX21HSXFBSE9MVDcwVmswWGNPek5aaWlWeWI1QUNzNkowQU10eVFyQ1pmY3JCaGVuMXRXM1luMlExbENtS2pPcUNRbHVUN2lqSlBnTWRYaHFJR1FIMnZNakxFNWt1Q1hhYjU5ZHNmWnRJTDNQ?oc=5",
-     "source": "Yahoo! Finance Canada",
+     "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQWWxhNFI0SVRHbU40aG5oZjlvQmlJQmhjREdfRzdNMmo0eVo3aTBjV3J5UlhqR0ZIRHpxdHdPTVlIc0dtM3N1dDB5dzFuYkIyMHBJMjhJbldsMmx3NEVJSVRYRFhPMWxWallleXVrTV9hUDJ2VUpKYS04WllVQTFCLWc2SkIxMnhBZ2VBY3J0MGlzQ2tvZlBzcmNEMHppM19wMVh6N19NRWZJMWpla0J1YURaTHVpbllZR2ZHVGRCRUY4WV8zSG4yWmd2OFRuNE8tcHo4LTI1RUd4alZXbm5F?oc=5",
+     "source": "Proactive financial news",
      "ts": 1796397840.0,
      "score": -2.0
     },
@@ -726,8 +727,8 @@
    ]
   },
   "korea": {
-   "sentiment": 0.196,
-   "count": 75,
+   "sentiment": 0.049,
+   "count": 71,
    "veto": false,
    "top": [
     {
@@ -745,13 +746,6 @@
      "score": 4.0
     },
     {
-     "title": "Japan, South Korea Stocks Extend Gains as Kospi Closes Up 3.17%; SoftBank Rises Nearly 9%, Kioxia Jumps Over 7%",
-     "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNRURWZkVPSkJlbl9WN3lMLXRpQlZncHFLd1NTZmtoZ1poa0pvT0N5V2pZNmNmREhOM2E1MmVpLUFla1ZhZU1hT2ZwbmVma0FXM3Riel9ySzdDTkRVc29DeU1PRXVaUlRHbzI2VzFpYl9nVzN5WVY5eEdlVXMzemJJVHhBYnZXeEN3OEtPREtEMHU4YXBha011V0lWOTNzYlRxV3FmM3dLQ2Zpdlg1VjVUUFVQVnZ4clVGZktfaGhjSlpWYVlZeWdXZE9tNVBQNGFFc2QyX1lR?oc=5",
-     "source": "TradingKey",
-     "ts": 1796281362.0,
-     "score": 4.0
-    },
-    {
      "title": "KOSPI Plunges 5% As AI Investment Concerns Trigger Profit-Taking",
      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNNHZWSTBiLUU4NmRKV2FySDd5dXJ2T28wSHF3VGExOVBaNHVfM1p6LURqZlFGenAxY2s5dEZ3OWNETlJtZk4zN1JtQk8tSzc0R3JXYmdsQ0FfM2JPRmRJNkpWOEsxMXBkWU5RZEZjcXhMMDFhTkk2R3p6Wm9oejc4R0pUUnl2b191OGJYVkF0QlotMjZwa1Y5WUNBWmNiZUh6a0taZ2tIVzdtcGJL?oc=5",
      "source": "BusinessToday Malaysia",
@@ -766,6 +760,13 @@
      "score": -3.0
     },
     {
+     "title": "KOSPI Plunges on OpenAI Shock; Samsung, SK hynix Swing to 3% Losses",
+     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQc21IQjVpQ1ZyZ1hMZ3VFX0c3UHd3VXRkYlZnZU5uTjBSTjhLQUJDSmxzRzE2WTFCaEo2VENzVm9XcFVQaWZ4LXVtc3JHTjhkZl9aWjRwQlpwRzZxZzVhUlNSM1NuVUlJN0hoSHl4Si15Y0k1a2pnM1RWZjBtbWtPUnZEclhJcllxczdwc05FZ3lqRjZ4T0I2SHg3RXNpM1k?oc=5",
+     "source": "Seoul Economic Daily",
+     "ts": 1796362983.0,
+     "score": -3.0
+    },
+    {
      "title": "DRAM Prices Hit Record High; Hong Kong Memory Stocks Surge, Samsung Electronics and SK Hynix Rally Together",
      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5SZkhoMXNjQUhqWF9kSTJ4RUtTNWxMMkplOU01WHVCY3BXSlBNbzlnaUdpX2FseW9FRTlwdUg1dGh0SDFhT3N2cEJPRDJUbHdZdkRKVTY5SkhESlZBMjVJZWU1d0h0TGl5Z3JILVVuNGYzSFBQcXc?oc=5",
      "source": "BigGo Finance",
@@ -775,8 +776,8 @@
    ]
   },
   "gold": {
-   "sentiment": 0.106,
-   "count": 172,
+   "sentiment": 0.289,
+   "count": 178,
    "veto": false,
    "top": [
     {
@@ -1676,6 +1677,15 @@
    "exposure": "0.0",
    "drawdown_pct": "-5.778",
    "benchmark": "6978.07",
+   "open_positions": "0"
+  },
+  {
+   "time": "2026-12-05T10:35:15Z",
+   "equity": "9654.29",
+   "cash": "9654.29",
+   "exposure": "0.0",
+   "drawdown_pct": "-5.778",
+   "benchmark": "7060.06",
    "open_positions": "0"
   }
  ],
