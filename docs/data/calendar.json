@@ -1,14 +1,34 @@
 [
  {
-  "title": "Average Hourly Earnings m/m",
-  "ts": 1796391000.0
+  "title": "Federal Funds Rate",
+  "ts": 1796842800.0
  },
  {
-  "title": "Non-Farm Employment Change",
-  "ts": 1796391000.0
+  "title": "FOMC Economic Projections",
+  "ts": 1796842800.0
  },
  {
-  "title": "Unemployment Rate",
-  "ts": 1796391000.0
+  "title": "FOMC Statement",
+  "ts": 1796842800.0
+ },
+ {
+  "title": "FOMC Press Conference",
+  "ts": 1796844600.0
+ },
+ {
+  "title": "Core CPI m/m",
+  "ts": 1796909400.0
+ },
+ {
+  "title": "Core CPI y/y",
+  "ts": 1796909400.0
+ },
+ {
+  "title": "CPI m/m",
+  "ts": 1796909400.0
+ },
+ {
+  "title": "CPI y/y",
+  "ts": 1796909400.0
  }
 ]
