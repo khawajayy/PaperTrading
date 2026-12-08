@@ -1,22 +1,7 @@
 {
- "cash": 8688.22771853,
- "positions": {
-  "SOXSB": {
-   "trade_id": "T00019",
-   "qty": 19.44,
-   "entry_price": 49.64480999999999,
-   "entry_time": 1796642754.1327906,
-   "initial_stop": 46.66813117233109,
-   "stop": 51.00798540679731,
-   "atr": 1.190671531067562,
-   "high_water": 54.58,
-   "entry_fee": 0.9650951064000001,
-   "entry_score": 65.6,
-   "last_price": 51.98,
-   "last_checked_bar": 1796694600000
-  }
- },
- "ledger_seq": 75,
+ "cash": 9677.34545414,
+ "positions": {},
+ "ledger_seq": 77,
  "trade_seq": 19,
  "peak_equity": 10246.31295132,
  "day": {
@@ -56,5 +41,5 @@
   "XAUT": 4111.86,
   "PAXG": 4122.14
  },
- "last_equity": 9698.718918530001
+ "last_equity": 9677.34545414
 }
