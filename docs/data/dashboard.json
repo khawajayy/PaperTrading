@@ -1,16 +1,16 @@
 {
- "generated_at": "2026-12-08T13:05:59Z",
+ "generated_at": "2026-12-09T00:03:50Z",
  "started_at": "2026-11-05T06:50:59Z",
  "starting_cash": 10000,
- "cash": 9677.35,
- "equity": 9677.35,
- "exposure": 0.0,
+ "cash": 8708.67,
+ "equity": 9675.54,
+ "exposure": 966.87,
  "stats": {
-  "return_pct": -3.23,
+  "return_pct": -3.24,
   "max_drawdown_pct": -5.8,
-  "sharpe": -3.13,
-  "benchmark_return_pct": -34.79,
-  "days": 34
+  "sharpe": -3.1,
+  "benchmark_return_pct": -6.02,
+  "days": 35
  },
  "trade_stats": {
   "trades": 19,
@@ -75,31 +75,79 @@
    "pnl": -188.54
   }
  ],
- "positions": [],
+ "positions": [
+  {
+   "symbol": "SOXSB",
+   "qty": 17.77,
+   "entry_price": 54.457215,
+   "price": 54.41,
+   "stop": 51.18317206824261,
+   "value": 966.87,
+   "pnl": -1.81,
+   "pnl_pct": -0.19,
+   "r": -0.03,
+   "entry_time": "2026-12-09T00:03:50Z",
+   "entry_score": 71.7
+  }
+ ],
  "signals": [
   {
-   "symbol": "KORUB",
-   "name": "Direxion South Korea Bull 3X",
+   "symbol": "SOXSB",
+   "name": "Direxion Semiconductor Bear 3X",
    "leverage": 3,
-   "group": "korea",
-   "price": 7.465,
-   "change_24h_pct": 5.807,
-   "spread_pct": 0.134,
-   "quote_volume": 9781075,
+   "group": "semis_short",
+   "price": 54.42,
+   "change_24h_pct": 2.508,
+   "spread_pct": 0.037,
+   "quote_volume": 10266087,
    "premium_pct": null,
-   "final": 30.3,
-   "tech": 40.4,
-   "news": 1.1,
-   "macro": -11.2,
-   "rsi": 58.1,
-   "adx": 22.5,
-   "atr_pct": 2.18,
-   "vol_ratio": 0.76,
+   "final": 71.7,
+   "tech": 53.2,
+   "news": 11.7,
+   "macro": 6.8,
+   "rsi": 66.0,
+   "adx": 31.1,
+   "atr_pct": 2.39,
+   "vol_ratio": 1.05,
    "points": {
     "trend_1h": 12,
     "trend_4h": 12,
     "trend_1d": -12,
     "rsi": 12,
+    "macd_sign": 8,
+    "macd_slope": 6,
+    "adx": 12,
+    "breakout": 0,
+    "volume": 0
+   },
+   "gates": [],
+   "error": null,
+   "action": "BOUGHT at 54.4572",
+   "held": true
+  },
+  {
+   "symbol": "SNXXB",
+   "name": "Tradr 2X Long Sandisk",
+   "leverage": 2,
+   "group": "semis_long",
+   "price": 15.69,
+   "change_24h_pct": -6.726,
+   "spread_pct": 0.127,
+   "quote_volume": 1895941,
+   "premium_pct": null,
+   "final": 2.1,
+   "tech": 19.1,
+   "news": -10.2,
+   "macro": -6.8,
+   "rsi": 86.5,
+   "adx": 71.0,
+   "atr_pct": 5.53,
+   "vol_ratio": 0.13,
+   "points": {
+    "trend_1h": 12,
+    "trend_4h": 12,
+    "trend_1d": -12,
+    "rsi": -8,
     "macd_sign": 8,
     "macd_slope": -6,
     "adx": 12,
@@ -107,141 +155,34 @@
     "volume": 0
    },
    "gates": [
-    "score 30.3 is below 55"
+    "score 2.1 is below 55",
+    "overextended (5.5 ATR above EMA20)",
+    "conflicts with open SOXSB"
    ],
    "error": null,
    "action": null,
    "held": false
   },
   {
-   "symbol": "SOXSB",
-   "name": "Direxion Semiconductor Bear 3X",
+   "symbol": "KORUB",
+   "name": "Direxion South Korea Bull 3X",
    "leverage": 3,
-   "group": "semis_short",
-   "price": 49.875,
-   "change_24h_pct": -2.714,
-   "spread_pct": 0.02,
-   "quote_volume": 10737109,
+   "group": "korea",
+   "price": 7.225,
+   "change_24h_pct": 3.438,
+   "spread_pct": 0.138,
+   "quote_volume": 5262440,
    "premium_pct": null,
-   "final": 21.6,
-   "tech": -2.1,
-   "news": 12.5,
-   "macro": 11.2,
-   "rsi": 47.2,
-   "adx": 21.1,
-   "atr_pct": 2.49,
-   "vol_ratio": 0.84,
+   "final": -40.7,
+   "tech": -34.0,
+   "news": 0.1,
+   "macro": -6.8,
+   "rsi": 45.0,
+   "adx": 14.3,
+   "atr_pct": 2.05,
+   "vol_ratio": 0.53,
    "points": {
-    "trend_1h": 12,
-    "trend_4h": 12,
-    "trend_1d": -12,
-    "rsi": 0,
-    "macd_sign": -8,
-    "macd_slope": 6,
-    "adx": -12,
-    "breakout": 0,
-    "volume": 0
-   },
-   "gates": [
-    "score 21.6 is below 55"
-   ],
-   "error": null,
-   "action": null,
-   "held": false
-  },
-  {
-   "symbol": "XAUT",
-   "name": "Tether Gold",
-   "leverage": 1,
-   "group": "gold",
-   "price": 3753.565,
-   "change_24h_pct": 0.6,
-   "spread_pct": 0.0,
-   "quote_volume": 16263122,
-   "premium_pct": null,
-   "final": 5.3,
-   "tech": 14.9,
-   "news": -0.6,
-   "macro": -9.0,
-   "rsi": 49.2,
-   "adx": 18.7,
-   "atr_pct": 0.39,
-   "vol_ratio": 0.71,
-   "points": {
-    "trend_1h": 12,
-    "trend_4h": 12,
-    "trend_1d": -12,
-    "rsi": 0,
-    "macd_sign": 8,
-    "macd_slope": -6,
-    "adx": 0,
-    "breakout": 0,
-    "volume": 0
-   },
-   "gates": [
-    "score 5.3 is below 55"
-   ],
-   "error": null,
-   "action": null,
-   "held": false
-  },
-  {
-   "symbol": "MVLLB",
-   "name": "GraniteShares 2X Long Marvell",
-   "leverage": 2,
-   "group": "semis_long",
-   "price": 8.75,
-   "change_24h_pct": 6.577,
-   "spread_pct": 0.228,
-   "quote_volume": 239438,
-   "premium_pct": null,
-   "final": 3.5,
-   "tech": 17.0,
-   "news": -2.3,
-   "macro": -11.2,
-   "rsi": 55.0,
-   "adx": 15.8,
-   "atr_pct": 2.03,
-   "vol_ratio": 1.47,
-   "points": {
-    "trend_1h": 12,
-    "trend_4h": 12,
-    "trend_1d": -12,
-    "rsi": 12,
-    "macd_sign": 8,
-    "macd_slope": -6,
-    "adx": 0,
-    "breakout": 0,
-    "volume": -10
-   },
-   "gates": [
-    "score 3.5 is below 55",
-    "24h volume too low"
-   ],
-   "error": null,
-   "action": null,
-   "held": false
-  },
-  {
-   "symbol": "PAXG",
-   "name": "Paxos Gold",
-   "leverage": 1,
-   "group": "gold",
-   "price": 3751.9049999999997,
-   "change_24h_pct": 0.592,
-   "spread_pct": 0.0,
-   "quote_volume": 14349960,
-   "premium_pct": null,
-   "final": -18.1,
-   "tech": -8.5,
-   "news": -0.6,
-   "macro": -9.0,
-   "rsi": 48.3,
-   "adx": 14.6,
-   "atr_pct": 0.4,
-   "vol_ratio": 0.76,
-   "points": {
-    "trend_1h": 12,
+    "trend_1h": -12,
     "trend_4h": 12,
     "trend_1d": -12,
     "rsi": 0,
@@ -252,115 +193,79 @@
     "volume": 0
    },
    "gates": [
-    "score -18.1 is below 55"
+    "score -40.7 is below 55"
    ],
    "error": null,
    "action": null,
    "held": false
   },
   {
-   "symbol": "INTCB",
-   "name": "Intel",
+   "symbol": "PAXG",
+   "name": "Paxos Gold",
    "leverage": 1,
-   "group": "semis_long",
-   "price": 56.695,
-   "change_24h_pct": 0.692,
-   "spread_pct": 0.018,
-   "quote_volume": 2141993,
+   "group": "gold",
+   "price": 3735.585,
+   "change_24h_pct": -0.686,
+   "spread_pct": 0.0,
+   "quote_volume": 10943697,
    "premium_pct": null,
-   "final": -41.2,
-   "tech": -21.3,
-   "news": -8.7,
-   "macro": -11.2,
-   "rsi": 52.5,
-   "adx": 20.3,
-   "atr_pct": 0.92,
-   "vol_ratio": 1.54,
+   "final": -47.0,
+   "tech": -53.2,
+   "news": 3.2,
+   "macro": 3.0,
+   "rsi": 38.7,
+   "adx": 12.5,
+   "atr_pct": 0.35,
+   "vol_ratio": 1.19,
    "points": {
     "trend_1h": -12,
-    "trend_4h": -12,
+    "trend_4h": 12,
     "trend_1d": -12,
-    "rsi": 12,
-    "macd_sign": 8,
+    "rsi": -8,
+    "macd_sign": -8,
     "macd_slope": -6,
-    "adx": 12,
-    "breakout": 0,
-    "volume": -10
-   },
-   "gates": [
-    "score -41.2 is below 55"
-   ],
-   "error": null,
-   "action": null,
-   "held": false
-  },
-  {
-   "symbol": "SOXLB",
-   "name": "Direxion Semiconductor Bull 3X",
-   "leverage": 3,
-   "group": "semis_long",
-   "price": 35.015,
-   "change_24h_pct": 1.743,
-   "spread_pct": 0.029,
-   "quote_volume": 37596201,
-   "premium_pct": null,
-   "final": -59.9,
-   "tech": -36.2,
-   "news": -12.5,
-   "macro": -11.2,
-   "rsi": 51.3,
-   "adx": 19.7,
-   "atr_pct": 2.55,
-   "vol_ratio": 0.78,
-   "points": {
-    "trend_1h": -12,
-    "trend_4h": -12,
-    "trend_1d": -12,
-    "rsi": 0,
-    "macd_sign": 8,
-    "macd_slope": -6,
-    "adx": 0,
-    "breakout": 0,
+    "adx": -6,
+    "breakout": -10,
     "volume": 0
    },
    "gates": [
-    "score -59.9 is below 55"
+    "score -47.0 is below 55"
    ],
    "error": null,
    "action": null,
    "held": false
   },
   {
-   "symbol": "MUUB",
-   "name": "Direxion Micron Bull 2X",
-   "leverage": 2,
-   "group": "semis_long",
-   "price": 12.085,
-   "change_24h_pct": 1.509,
-   "spread_pct": 0.248,
-   "quote_volume": 280586,
+   "symbol": "XAUT",
+   "name": "Tether Gold",
+   "leverage": 1,
+   "group": "gold",
+   "price": 3735.955,
+   "change_24h_pct": -0.585,
+   "spread_pct": 0.0,
+   "quote_volume": 19707856,
    "premium_pct": null,
-   "final": -60.9,
-   "tech": -38.3,
-   "news": -11.4,
-   "macro": -11.2,
-   "rsi": 50.4,
-   "adx": 30.7,
-   "atr_pct": 2.08,
-   "vol_ratio": 1.67,
+   "final": -57.6,
+   "tech": -63.8,
+   "news": 3.2,
+   "macro": 3.0,
+   "rsi": 38.5,
+   "adx": 14.1,
+   "atr_pct": 0.35,
+   "vol_ratio": 1.61,
    "points": {
     "trend_1h": -12,
-    "trend_4h": -12,
+    "trend_4h": 12,
     "trend_1d": -12,
-    "rsi": 0,
-    "macd_sign": 8,
+    "rsi": -8,
+    "macd_sign": -8,
     "macd_slope": -6,
-    "adx": -12,
-    "breakout": 0,
-    "volume": 10
+    "adx": -6,
+    "breakout": -10,
+    "volume": -10
    },
    "gates": [
-    "score -60.9 is below 55"
+    "score -57.6 is below 55"
    ],
    "error": null,
    "action": null,
@@ -371,58 +276,184 @@
    "name": "Sandisk",
    "leverage": 1,
    "group": "semis_long",
-   "price": 92.155,
-   "change_24h_pct": -3.325,
+   "price": 88.11500000000001,
+   "change_24h_pct": -1.619,
    "spread_pct": 0.011,
-   "quote_volume": 12381784,
+   "quote_volume": 10184299,
    "premium_pct": null,
-   "final": -90.6,
-   "tech": -68.1,
-   "news": -11.3,
-   "macro": -11.2,
-   "rsi": 42.7,
-   "adx": 41.1,
-   "atr_pct": 1.55,
-   "vol_ratio": 1.43,
+   "final": -78.7,
+   "tech": -61.7,
+   "news": -10.2,
+   "macro": -6.8,
+   "rsi": 34.6,
+   "adx": 39.2,
+   "atr_pct": 1.76,
+   "vol_ratio": 1.01,
    "points": {
     "trend_1h": -12,
     "trend_4h": -12,
     "trend_1d": -12,
-    "rsi": -8,
+    "rsi": -12,
     "macd_sign": 8,
     "macd_slope": -6,
     "adx": -12,
     "breakout": 0,
-    "volume": -10
+    "volume": 0
    },
    "gates": [
-    "score -90.6 is below 55"
+    "score -78.7 is below 55",
+    "conflicts with open SOXSB"
    ],
    "error": null,
    "action": null,
    "held": false
   },
   {
-   "symbol": "SNXXB",
-   "name": "Tradr 2X Long Sandisk",
+   "symbol": "MVLLB",
+   "name": "GraniteShares 2X Long Marvell",
    "leverage": 2,
    "group": "semis_long",
-   "price": 0.0,
-   "change_24h_pct": -26.812,
-   "spread_pct": 99.0,
-   "quote_volume": 2312278,
+   "price": 8.27,
+   "change_24h_pct": 0.0,
+   "spread_pct": 0.242,
+   "quote_volume": 265349,
    "premium_pct": null,
-   "final": null,
-   "tech": null,
-   "news": null,
-   "macro": null,
-   "rsi": null,
-   "adx": null,
-   "atr_pct": null,
-   "vol_ratio": null,
-   "points": null,
-   "gates": [],
-   "error": "not enough fresh candles",
+   "final": -87.9,
+   "tech": -74.5,
+   "news": -6.6,
+   "macro": -6.8,
+   "rsi": 37.4,
+   "adx": 20.1,
+   "atr_pct": 2.08,
+   "vol_ratio": 1.27,
+   "points": {
+    "trend_1h": -12,
+    "trend_4h": -12,
+    "trend_1d": -12,
+    "rsi": -8,
+    "macd_sign": -8,
+    "macd_slope": -6,
+    "adx": -12,
+    "breakout": 0,
+    "volume": 0
+   },
+   "gates": [
+    "score -87.9 is below 55",
+    "conflicts with open SOXSB"
+   ],
+   "error": null,
+   "action": null,
+   "held": false
+  },
+  {
+   "symbol": "INTCB",
+   "name": "Intel",
+   "leverage": 1,
+   "group": "semis_long",
+   "price": 54.815,
+   "change_24h_pct": -0.94,
+   "spread_pct": 0.018,
+   "quote_volume": 1706823,
+   "premium_pct": null,
+   "final": -88.6,
+   "tech": -74.5,
+   "news": -7.3,
+   "macro": -6.8,
+   "rsi": 37.5,
+   "adx": 24.8,
+   "atr_pct": 0.97,
+   "vol_ratio": 0.3,
+   "points": {
+    "trend_1h": -12,
+    "trend_4h": -12,
+    "trend_1d": -12,
+    "rsi": -8,
+    "macd_sign": -8,
+    "macd_slope": -6,
+    "adx": -12,
+    "breakout": 0,
+    "volume": 0
+   },
+   "gates": [
+    "score -88.6 is below 55",
+    "conflicts with open SOXSB"
+   ],
+   "error": null,
+   "action": null,
+   "held": false
+  },
+  {
+   "symbol": "SOXLB",
+   "name": "Direxion Semiconductor Bull 3X",
+   "leverage": 3,
+   "group": "semis_long",
+   "price": 32.175,
+   "change_24h_pct": -2.397,
+   "spread_pct": 0.031,
+   "quote_volume": 30237809,
+   "premium_pct": null,
+   "final": -97.2,
+   "tech": -78.7,
+   "news": -11.7,
+   "macro": -6.8,
+   "rsi": 34.3,
+   "adx": 30.4,
+   "atr_pct": 2.78,
+   "vol_ratio": 0.87,
+   "points": {
+    "trend_1h": -12,
+    "trend_4h": -12,
+    "trend_1d": -12,
+    "rsi": -12,
+    "macd_sign": -8,
+    "macd_slope": -6,
+    "adx": -12,
+    "breakout": 0,
+    "volume": 0
+   },
+   "gates": [
+    "score -97.2 is below 55",
+    "conflicts with open SOXSB"
+   ],
+   "error": null,
+   "action": null,
+   "held": false
+  },
+  {
+   "symbol": "MUUB",
+   "name": "Direxion Micron Bull 2X",
+   "leverage": 2,
+   "group": "semis_long",
+   "price": 10.975000000000001,
+   "change_24h_pct": -3.772,
+   "spread_pct": 0.273,
+   "quote_volume": 203930,
+   "premium_pct": null,
+   "final": -100,
+   "tech": -100.0,
+   "news": -6.5,
+   "macro": -6.8,
+   "rsi": 31.5,
+   "adx": 33.0,
+   "atr_pct": 2.35,
+   "vol_ratio": 2.71,
+   "points": {
+    "trend_1h": -12,
+    "trend_4h": -12,
+    "trend_1d": -12,
+    "rsi": -12,
+    "macd_sign": -8,
+    "macd_slope": -6,
+    "adx": -12,
+    "breakout": -10,
+    "volume": -10
+   },
+   "gates": [
+    "score -100.0 is below 55",
+    "24h volume too low",
+    "conflicts with open SOXSB"
+   ],
+   "error": null,
    "action": null,
    "held": false
   }
@@ -431,27 +462,27 @@
  "macro": {
   "vix": {
    "symbol": "^VIX",
-   "last": 22.16,
-   "ma20": 23.489,
-   "chg_5d_pct": 15.06
+   "last": 21.83,
+   "ma20": 23.472,
+   "chg_5d_pct": 13.34
   },
   "dxy": {
    "symbol": "DX-Y.NYB",
-   "last": 104.876,
-   "ma20": 103.977,
-   "chg_5d_pct": 0.15
+   "last": 104.753,
+   "ma20": 103.971,
+   "chg_5d_pct": 0.03
   },
   "us10y": {
    "symbol": "^TNX",
    "last": 5.004,
-   "ma20": 5.006,
-   "chg_5d_pct": 1.65
+   "ma20": 5.013,
+   "chg_5d_pct": -0.99
   },
   "smh": {
    "symbol": "SMH",
-   "last": 423.32,
-   "ma20": 457.503,
-   "chg_5d_pct": -5.77
+   "last": 422.91,
+   "ma20": 454.278,
+   "chg_5d_pct": -9.47
   }
  },
  "calendar": [
@@ -494,10 +525,31 @@
  },
  "news": {
   "semis": {
-   "sentiment": -0.835,
-   "count": 55,
+   "sentiment": -0.783,
+   "count": 115,
    "veto": false,
    "top": [
+    {
+     "title": "SSE Composite Falls 1.24% to 3,618.69 as AI Chip Rout Sweeps Shanghai; ChiNext Plunges 4.5%",
+     "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQSkhKTVF1UmpxV1AxWEpsclpCTGJqdVVndjlic3UzYTY2eDVyQ1ljLXVfUzJZY21fX3lreU4xSTJLeGZESDZwLWNWZEdnM1VZUlM2OVYyc0VQY2dXb2VZU3VBUmI2N0E1WXlzRW9JdllHYUJwX01XOEdraDJfNVF4Z3U4RFcwMjZ0QnpQMGplNUNMVHM2NHpLcHg0dUlpR1ppWkZFcmNCU0FNcEd4REhSUmx3RDFWbmx6U0YyRHF5dEk?oc=5",
+     "source": "BBN Times",
+     "ts": 1796716762.0,
+     "score": -4.0
+    },
+    {
+     "title": "US Stock Market Trends (December 8): Tesla Plunges 10%, NVIDIA Falls for Fourth Consecutive Session With Cumulative Dro\u2026",
+     "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPdFRiRlpFaVEwNWhqVndueVl4RTh5UmlZcG5fNnIzTHpHbktYQ1BWMmJxQTNlZm1qWXJtRVZHcE5adWRwSlFZTjR2VTRxa0NXLTRYUFQ3MW1RNFR5dTdhSjhSX2RrYThSRjRKa3FoUFN0cU1HcU9Za25TczdDQmdUUmlodW1UTjVoSGp5TkRrb0VIOU0tbnZKRENUX05DWDZuWVo1b0hXU3B6bkt4UzNDVndHbFRPdXozSFdmTXpydnlmS2ZLVTUw?oc=5",
+     "source": "\u6df1\u6f6eTechFlow",
+     "ts": 1796692885.0,
+     "score": -4.0
+    },
+    {
+     "title": "Nvidia\u2019s Jensen Huang Faces Bipartisan Pushback in Congress as AI Chip Export Curbs Return to Focus",
+     "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQR0JMaWRfQkI5UVgxQzlHV01WcFRfU0ZVUE9jcjVqcThfWl83dHRTaDlBVEZGaXY3TDhRZmU5REhDUlVSTHBENEhPOWltdFBPS3p5NFA3d0VCZEJiek1zRnVDdVFEZDVKTWVhTDg4cEJ0ck85RHhubXMyYWtlamhMX3liSTB2TmhmN3V1bjRjYUQwN0NqMWszNEdYM2pIb0M3OUdfbnhKQllOOVFfNWlBOU82c3NjUDk2MFlWV3RsV1F5b3dPeTRiRXJjOVNQeklZaFZZ?oc=5",
+     "source": "JournalArta",
+     "ts": 1796757546.0,
+     "score": -3.0
+    },
     {
      "title": "Nvidia chip suppliers prioritize US data centers amid export curbs on China",
      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNenB4MnJYSjBtZkpfYXJvMEJnTTJOT3BDaTVTWnRiMnVFOWdKYS0xcUU1SzVFblNIbXhURW1jdTljTHFVZmNwaEZYYlVuUXVqT3FMdGhNb1Q3UWt1MGo3YmlyYmpNcGdON3Y2Mm4yMHg1TUNabVQxUWdPUWRXSUZfVzJJSEVoaXdmV1VuM01MM0U0ZS1FM3VpVFYzZEd6ZnBXcURRckV3?oc=5",
@@ -506,45 +558,24 @@
      "score": -3.0
     },
     {
-     "title": "Update: US Equity Indexes Drop as Nvidia Mires Technology in Negative Sentiment, Tesla Plunges",
-     "link": "https://finance.yahoo.com/markets/stocks/articles/us-equity-indexes-drop-nvidia-192021448.html?.tsrc=rss",
-     "source": "Yahoo Finance",
-     "ts": 1796671221.0,
+     "title": "Broadcom Earnings Preview: Can AI Revenue Reverse the Semiconductor Stock Crash?",
+     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQM0MxTWhyR0dDR2F4M25qTGF3bWNzTHF6ZlYxcTg5U05Hb2ZUd3RtVTdvMG5hRDlJRFZSbURmU2dOTXB0S3laZWpHTVR5M3dGd2RGUkZRMHVqbDJJekdmZnNkOEg2MHAyYzZPcEJaVkZrb3p3dzVGdFhmMUloWk1ONlF5YS1Nd2hLVHBtR3FRa0tKZElBN3BnWmtJcXRNTF9Ycndib1g0ajFPZw?oc=5",
+     "source": "Coinpaper",
+     "ts": 1796681240.0,
      "score": -3.0
     },
     {
-     "title": "Why Did Taiwan Stocks Crash 5% Today? Nvidia's Shipment Review Hits TSMC and Asia's Chip Giants",
-     "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPbmQ5QXN6U3ZqV1ZUdE0wMXlTSkJFTXdGQjhoYlg1cU9Fa0lqRXZMMEc0R2pOT24tRWdUdEYtRXZ2cTRJRFU4cFRMRDBGNk5hQTVxdTV0bGh5b2RKa19SclozbDFITURRYmliR2RGM25EdVhabVd4dl9BYUE2WGM2QzR6SkRZaDdKeE9KaEctTjZfeUF2V28wM25QYlltdmVNU2xwck5ydThLMTlWMklHdFBlY3l0TEVqNDhibXJPN2Q2QnJJeWk4?oc=5",
-     "source": "BBN Times",
-     "ts": 1796661293.0,
-     "score": -3.0
-    },
-    {
-     "title": "Citi Slashes Nvidia Price Target to $190 on Tighter AI Chip Export Curbs",
-     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1ScWo5TGFRWjkxNnZZWEo2ZG1PdllHbzZPLWNKc1FXV2tLemdrUWtEeW1neVc2T0NKcE1lV1pRbUUyM0pYUGxTel9hUU1MLXktTHd1eEVEVXVzUW1fdFlES01OS3FVeTFEN0Q1WkJkMTh2a2c1dmc?oc=5",
+     "title": "Nvidia, Tesla Double Whammy Drags New York Markets Lower; Philadelphia Semiconductor Index Plunges 4%",
+     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE0xNEN1cTlhaU40b0VyTWJqT1RMYzVMaW1qRC1HYkFqZVZFZ2lOMERsZnRPcXNndnVYVzd0XzdTZXRCSXB4TkFMNFBqUFpiQzluMXBrTnJGWl9wQmlVYnkySHBWMW81dlRHa0FOaTNrQWtINWhQMVE?oc=5",
      "source": "BigGo Finance",
-     "ts": 1796646300.0,
+     "ts": 1796680500.0,
      "score": -3.0
-    },
-    {
-     "title": "Vance says Huang is not under investigation as he urges tougher chip export controls",
-     "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOaU84OXpOc2pfbXduNm04N2xseFkzRXdrV3BVMjFKQXlVQ3gyMThNWE1QNlRIeUxfcDFoeDhvaEVrRVZYVW9aUTE2RnAtUmRVaXdKRnZKVkd3ckZaby1ocVJFeEYzZHNsb3dlemh6Vy1RNkZURTZOd0xVT0FPZVBhZWVtZkxpclpCLUh0U0xUNXV5MlNoRXZlM1hsNTJDZi1NODhuWWNiNFBtV2VEcmsxTkhSbXFha3dydjBHWDZMZHM?oc=5",
-     "source": "JournalArta",
-     "ts": 1796707890.0,
-     "score": -2.0
-    },
-    {
-     "title": "TSMC, Samsung reportedly halt some Chinese automotive chip projects as US tightens export controls",
-     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQcFBCM1o0RkMzUGp0bWdxWGJxNlpkSnlaRVBzUWVtVXR1SzJZcmNacUdnVXg1d0xET0FKUkE2eDNqNzR4aXlrZkZrNVZvc0hoTm1TcWktd1EwUklJYS10Vmhoc05wOU5Dekt5TDRjYlJNbDMwNzBIdnlMRWlLX0F4bVpEZXUzSmdsZlhOVkhQTWpPLThhZWdKS1pvOA?oc=5",
-     "source": "CnEVPost",
-     "ts": 1796704260.0,
-     "score": -2.0
     }
    ]
   },
   "sandisk": {
-   "sentiment": -0.722,
-   "count": 86,
+   "sentiment": -0.635,
+   "count": 89,
    "veto": false,
    "top": [
     {
@@ -562,53 +593,53 @@
      "score": -4.0
     },
     {
-     "title": "Sandisk stock plunges 10.5% to $91.66, risking a test of $73.61 support",
-     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNNkY2alZyd2RVM0NmTlhWU0pGTWJieXFXcmV5bkl5cFRMNEpINWU4R2QwLWVta2hFbm8wMzZsLVQwZUlIaXpNSEl6NERURTRZQjZGR0VIaVRENUNVeHhTSkJoRVJJTkZCR09uY1BKdTE1OGN4dnN5U3RNbnk1VF96dnl0cGxqcDgyUkk3eGJyel96ajdoalJPQ0RUdXlBcEpVN29EaWxPUjlPUQ?oc=5",
-     "source": "JournalArta",
-     "ts": 1796659057.0,
-     "score": -3.0
-    },
-    {
-     "title": "SanDisk (SNDK) Technical Analysis: Stock Forecast, Support and Resistance, and Price Target After the Memory Selloff",
-     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOUUdRUEpBdTYya2E5QjRFN0xFTTBpdkxxMW1aYzNkNzJ4T0RCYklYZVRLSlNDWnVPQ0xWZ2NDZnh4eTdVMTFQSkMwM3E2WVNpa2tPYjFENE1pLUlSYW05R2hVQzVSaHlINlpTUkVVSEhMUFBXc0RkTXBsazBzNDlSczB6dlY5ZzA?oc=5",
-     "source": "MEXC",
-     "ts": 1796710988.0,
+     "title": "SNDU ETF Price Forecast \u2014 SNDU ($2.81) $3.35 Upside Target on 2x Sandisk Exposure After NAND Peak Selloff",
+     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPQl9tajJlT1JqUzRwQzFnVEdqdnBsM01uWXVza1prcTc0T2ZhYnpWR1pnTEFEZjVtelNvT093Y29QV3Q5RC1oT3g5SENJOUp1eWtaTnhrUE94c2Q1N0J0RGZQRVcyT21PbTEwdUpzMlZnRk4tYkJxcEZVbUVaU3YydS1jeHhkZjJtdmVteGpyS2R4UEpTaU5pOXhxcE1BcmVxZ3VvM0E4VWxNa3BhZ1E?oc=5",
+     "source": "TradingNEWS",
+     "ts": 1796764745.0,
      "score": -2.0
     },
     {
-     "title": "U.S. Stocks End Lower as Tesla Drops 10.37% and SanDisk Falls 11.35%",
-     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1jU3FVaGNLS0tQZGp4NFhVNFpUcGdMa2FQTVZIZDZLc1NMdUFUVU5oSE41UzNrQm9WOXRybUxTRzFLVXdDejdaYnU5MVIwblRlc0czZjRrUDFKZw?oc=5",
-     "source": "www.tokenpost.com",
-     "ts": 1796686992.0,
+     "title": "A 65-Year-Old Who Bought 1,000 SanDisk Shares at $29 a Year Ago Watched a Two-Day Selloff Sink It 15%. Here\u2019s What\u2019s Left of His $74,000 Gain",
+     "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQNWZMRXRVNlVoVXcydjh1VTZQcWZzZlRIa3RRcS1TMjZVbTdFVGNoX3J6QWdyUEQzc0lhX3NveExtNHljYTZBdUNVNENVR0NiaTRvTDd4Qi05UGZtYUhaejd0WEpfMVgzS1B1WjlOS2s1bkZMS1FiNDVZdG9DdEVsd3R4ZHd1N044U1JDWQ?oc=5",
+     "source": "Yahoo Finance",
+     "ts": 1796752520.0,
      "score": -2.0
     },
     {
-     "title": "The Downgrade Trigger For Sandisk Is In Play - Micron Is My Last Memory Buy Standing (MU)",
-     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNNE85MmFYVVRYSmpqaTZBT3pWY3lyelRJNTRXdkRQLXZZc2NNZ29vd1JwUC04NDZnbkdzWS10a25fRGlEU2pGSUp4dGdQd2xjTmNWS2pQb0JrMDVGc1RZZy1rbGV0LXQ2MTdhUjlNTldtekhYaEFySXhuUFNXb3Z3SlZDNVc3YTNLb1F6Vi0ybGRkNnV3Nmd6Rm5zTGNTMTlNQjFCVGFoa0lfR3h5NFVtSFpXOA?oc=5",
-     "source": "Seeking Alpha",
-     "ts": 1796682120.0,
+     "title": "Top 5 AI Trade Stocks Tied to Debt Reduction and Growth: Sandisk (NASDAQ:SNDK), Micron (NASDAQ:MU), Lumentum (NASDAQ:LITE), Everpure (NYSE:P) and Datadog (NASDAQ:DDOG), Which Stands Out After the Chip Sell-Off?",
+     "link": "https://news.google.com/rss/articles/CBMi2AJBVV95cUxPY0htWGFFUU1NTzNJeHl0Uk9oaGRKU3JSeDJudE44R2YzSDFNX1F0RkNFUERiUDAySDdjUXF2RnlPSGpnLUVkLUFjQzZobWJFTWhRLXJhZXpRdk92alZCdWNpLXJqSk1aNDRCajdfNkttLV9tWVpLZXQ4a1VIRmducHY3V0M5MmpDUTRtVmFjcm9BOXZuR0MyU0RTbVhLbWNuU0RmRm5UMVhwWmxSVVBHNTJUWGFXdUF3Nm5sWE5BM1dGd3ZCTEhZUDRjOWh6TElmR19kTkFUdlR2cVRBTWdQaVFhRzh3ZUpSMGljbFlPTmpNOXdfaW9ZWl85NUV3VVJQX3FpYlgwOU9pb3lmRE9GdkNnYzFEckJwNGdmbUM2c3ZydTBtUS1Bb0lmNG8wUHBPUFZwR3lFOFlJa2tlMXIyVEdIS1AzcXNIdzZzV1RMQXdubnV2MEI1Zg?oc=5",
+     "source": "kalkine.ca",
+     "ts": 1796744700.0,
+     "score": -2.0
+    },
+    {
+     "title": "Nvidia, Micron and Sandisk: Which Stock Has the Most Upside After the Latest Selloff? Wall Street Weighs In",
+     "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNa3FaQTlMUTZVSG0xbDRGOGFNcFp1RnBrNWFYWmZkaGx3REtkUWx6MTR0MHZ0WG1VTlhkRW1xX3NzWVV1MU10dEdGQ2JmUFhZQkwyejRXMHZEdWtvRU1rTXR2UmxleDQza1gwOTVKakZ4ZVN2UEZfdUozYTcySnN4MmFVRjRMVmpzWkU0U0dGdDZaamFWWGhQa2wyLTFHdXQ3NjZxMzY2NlFUWUlQek1iTXo1YlNFYTlFczVtZHd4dGY1dmViWENEM1VaQXZEcXFUY2V2Y1EzUjl0QQ?oc=5",
+     "source": "TipRanks",
+     "ts": 1796736691.0,
      "score": -2.0
     }
    ]
   },
   "marvell": {
-   "sentiment": 0.117,
-   "count": 35,
+   "sentiment": -0.303,
+   "count": 39,
    "veto": false,
    "top": [
     {
-     "title": "Marvell Falls 4% as AI Slowdown Fears Extend the Chip Sell-Off",
-     "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNSDVVWjAwQmtFVFIzTlZ4NzdrM1lmaVJ4NFA0ZUc4cFVTMzNEY3V0eS11Vm1STFhfcUJSMVFGRV9nYWRrZGgtaW1qQnRUTXlPVGhxZUlxTXFNbTFlc19YSVJ4SjhleHZtclEzQ3ZVRGE4dDZRNUs4VTN4amVMSDVZS3luV3JiWl9ILUQ3S0NHM1NDUQ?oc=5",
-     "source": "TIKR.com",
-     "ts": 1796657247.0,
-     "score": -3.0
+     "title": "Credo Sinks 6% as Marvell Launches Rival Cables Claiming \u201cIndustry\u2019s Longest AEC Reach\u201d",
+     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQblJ6YnFiTnktMlNNbVpXWGNNYVhzQlFOdERSMVpoNldySU1qZm5CNG5RQzhCM3pNVDBjVm1iUzA3cnlsb2dTdEc1blRIb25yWGpfRmktSmhNWGplM2Q4RUF6azhFcGs3T3AxRGtzRGt3WlJKRy16aHdBVU10bDk3eGYxekpWUDhscHJiakJ1SkxPSHBHeTYwRkx6RQ?oc=5",
+     "source": "Yahoo Finance",
+     "ts": 1796747395.0,
+     "score": -2.0
     },
     {
-     "title": "Marvell: The Premium Is Gone (Rating Upgrade) (MRVL)",
-     "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQMlNwWEhOVzdOMVB5TlI4WFl0bWdyNzE1ZUJyVXo0alBmYUh3NGlQUmkwaHZINkVBd1ExTGJhYW8zcDdRci1yS21LWGhzTXpBOGpHYzhZS3ozaFpMaWNiQm4yaHZvOXVaZlU5dTFobEh3bFowVi1BV0J2d3dFZ1Zjd0Jibl9SWjJDRGRv?oc=5",
-     "source": "Seeking Alpha",
-     "ts": 1796732905.0,
-     "score": 2.0
+     "title": "Marvell share price at risk below $146.71 as AI chip selloff overrides record quarter",
+     "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPTFotWk5pSGRJdzBWU3dZOERGdzh4Y1BaWGs5S3RHNjhweDhNME5hNnJmcGhQN3pzQ24xNUhCTUdrOWdBTmNhMzJxM1BCUTA2cHlWTV8yUkdwWF9GZ1ZKUmJsVnNmcjFOVmFqMzJvQ2hYaEVHWEM3VVhvQjQ5V00zLXJNbGUtTXhieWR0MFpvM1VYN2FKZHhVZVBwRHN4LXVXX1JTNVA2NmEweGRvWXFYVVdEbWplT1JuR196RzhSZVY?oc=5",
+     "source": "JournalArta",
+     "ts": 1796724779.0,
+     "score": -2.0
     },
     {
      "title": "Marvell Technology risks deeper losses at $146.71 as AI chip selloff extends slide",
@@ -632,17 +663,17 @@
      "score": 2.0
     },
     {
-     "title": "Analysts Are Bullish on These Technology Stocks: International Business Machines (IBM), Marvell (MRVL)",
-     "link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxObmRaVW9NOTlwTEJEYTlkellSU0x5dUVXb2lkdm03WTBBVlltN09DR2JPektFQmE1OHFrVlZEejZ5WFQ5T2RtaTlIQUYzUDl5ZXF6el9zcFhyYTlXVmhJMFJLMW5QWE1sclo1MXJhMUI1amt2aEZ6MlpjV2pqNU4zcjFCUV9DUG1kaUlZcnRlUHVCb05hcDVIZDJlWWJ4aU5DSlZVUzd3MUNVei1JT09pZm55UWg1eU9LRUVYNnM1Nmc1Tkg2WWVxMG13eVRDaVJEZEhKVTdaMDVPeXRkSkp2YkE2d1U5U3l3WjlvSzF3QXl0NnhWbUJQMUNyM1ZNUnVobzU0VjQtazNDUEM3aUE?oc=5",
-     "source": "The Globe and Mail",
-     "ts": 1796730204.0,
-     "score": 1.0
+     "title": "Credo Technology Stock Falls Amid Marvell's AI Connectivity Move",
+     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPcXhxY3hxTGJCTzZyUFhIdFVEVzhwUzh0UTdNc1JpNXZpNHhVSGVodlQ3MXJMUzRpNzFENl9QbWtKYm5VcTkyOFNTTUtlWmV5QU44d2p0eWw0X0FuRGpvSEw5dXp6TkhxeWx4RWV2dEw0MmxOYWpQMzVjczN4YThCaTBDbnBJeFBJVDhEbU5Pc0NzLXBzYm5fdDNyZW16WHc?oc=5",
+     "source": "KuCoin",
+     "ts": 1796757954.0,
+     "score": -1.0
     }
    ]
   },
   "micron": {
-   "sentiment": -0.731,
-   "count": 125,
+   "sentiment": -0.296,
+   "count": 135,
    "veto": false,
    "top": [
     {
@@ -690,8 +721,8 @@
    ]
   },
   "intel": {
-   "sentiment": -0.482,
-   "count": 59,
+   "sentiment": -0.366,
+   "count": 68,
    "veto": false,
    "top": [
     {
@@ -709,6 +740,13 @@
      "score": -3.0
     },
     {
+     "title": "Intel Shares Slide 11.8% in Chip Sell-Off",
+     "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFA0cHp3OHRWYTJhUEhlTWdqMWhQZndhZEYwanl6eW04Mkl3NC1scFlTUExKUWxjaEFXOW04TVNQbWRiT2JMdjJxYmQ0ODh0ZXd6R19aVHFUc0tWaC1ZNWFQZjBfLXJDQlVELTRrZGVEZUZFRTJNUlZsZjFsVUJpdw?oc=5",
+     "source": "Wisevoter",
+     "ts": 1796736420.0,
+     "score": -2.0
+    },
+    {
      "title": "Intel Shares Drop 5.79% Amid Semiconductor Sell-Off and Nvidia Scrutiny",
      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPRXFUMmZrQlVYSWRMRTRNR2xUNFJ5UUd6bm9meWZPV3NGTnA4MWU2TWQ1SUFIR3FjQlJVQTZnUExDRHpOWlFXMmVkWHUtdFV2TlZ4dE9oVk5FX3A0ekVqYTNGZkJRNVpOQnpjV0dtUFo1MTV5V1pxT3F0bVBTelcyMzFGNXdseEpOeXZiSlJ2OElNTTVTcThSQjNSd2JfWEpFWTRQLWhBdw?oc=5",
      "source": "KuCoin",
@@ -717,9 +755,9 @@
     },
     {
      "title": "Intel Stocks Fall 5.32% as AI Selloff Outweighs 78% Data Center Growth",
-     "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNdVdLdU5vSktyRm9VcWYyd3BiY1Vqc1hONHpkQnpoYllBbktnR0thUS0wdnNQMW1rT3ZBOFNTN1FWdW5ldzFOcnJ4VFpLSlN2MUJrWUphLVAtV0ZoZkJvSTFsN21NVGY2R0NRTmxnUWJpVzQ4MHJjNDFDN0RwMTBfSUd4dUJLUHZBMWdXR1NCZVBKdEhhY2RaQ1BGRC1LcElOMW9UQ0hGUUhsVTNDMERudGVBanZaMDNYVmF5dERzSWtpa1JzX0NN?oc=5",
-     "source": "TradingView",
-     "ts": 1796665141.0,
+     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNTk4xNXVVZzlCMTRDQ2o5ZlBQbGNRS3J2U3Exb25INkdTMGZkOGhRV0hNemlpbEJtWmpwRkVCMTlNNE5MMlo5RUpvUVBRdFdzODBxX24tbVFXNjRYYkJSdVRmQ0dFdm1UeFdhclBqQm5yYVRkR3kzSTN2SFhBR3N0dHhZaU1RY0ZlZWtmeTRwVk85ekZISlc1cTRPeHRGMWRDYTdYS2trdUc2UQ?oc=5",
+     "source": "GuruFocus",
+     "ts": 1796666047.0,
      "score": -2.0
     },
     {
@@ -728,18 +766,11 @@
      "source": "Pluang",
      "ts": 1796663943.0,
      "score": -2.0
-    },
-    {
-     "title": "Intel Is Falling Despite Reported Tesla Chip Talks. Is the Selloff a Buying Opportunity?",
-     "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQbWdQZWV4a0haQWxvMTFqTHZnVXBObkhiTDdZRVV1YjgyZHBhN1kxblBpTTNaeUFJX0lWUHd3TWZKWnhmUy01cG9HTGpQa2tRZWNXVlV4dnFwa2phZVhLY2g4eXUtT1lkV3kwc0xYWHh4bTlWSmp3OHhFTnhaTmNsNG5wcUttbUJ0V2NaQWdqRFlEMm1BRUVZZTVXdmx5NHR5RklmeUdpZ2lINkNJUDI5VlRVQlhpWFpPV2FxaFdUaFlVZHhiRWZUQ3hR?oc=5",
-     "source": "24/7 Wall St.",
-     "ts": 1796652180.0,
-     "score": -2.0
     }
    ]
   },
   "korea": {
-   "sentiment": 0.35,
+   "sentiment": 0.241,
    "count": 77,
    "veto": false,
    "top": [
@@ -752,10 +783,17 @@
     },
     {
      "title": "Japan, South Korea Stocks Rebound to Close Higher After Lower Open; Kospi Gains 2%, Nikkei Reclaims 60,000, SoftBank Jumps Over 7%",
-     "link": "https://news.google.com/rss/articles/CBMikwJBVV95cUxQRnkzSVlpbFhXemQzdTYyR2E4QlF1anQ0dnZucE5QZGdKYVZJV1NsT2hEWTJjTk5Vdk1OUmgxdkhOZTMxMFd3VllmYVE5WEo5Tk82V2NmOGk4ZXdxY1ZwSnlINFVheUFYNndQWHo1djRzOE80N092Q3hnMGVjS3J4NHlVaW1scnk0X21tUWNLWXNfUXpobElBZG9RSmVxZHh5aERFbVBPSmlHNm5MVjVubU42REgwVGNKZGxOLVg1bVBESlQ5SUYwNlhGUVR2bF96eElSU1B1WDB3OXVwR21DOTBrbXZKSWVZOTdzY3MwX0FESTMyRFFOUFR6QkZ2eHdkdmZiTy1rMkVGeUUzb2NrTXBFNA?oc=5",
-     "source": "NewsBreak: Local News & Alerts",
-     "ts": 1796713133.0,
+     "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOdEpBamp4ZUtrNmoya0doNnJLWU1kcXNsQllYVk1zb0tIZmV5RUd2S2I0NnNrcXBWeHpnMFlOT0Y5dEhTNjUwZ0RaaTdXeVUxazFpbF82blBvQXduS2JuWUFtaUxSYzYyTzl5M1lMdmdYUWsyeE1MdkRPSkZPUGg2dTI4VDV1WVRNeENGenU2Z1BTdW5vMGZBdktjSXNtYUxWbXhFbjhnY0RZZGlqTmtlczJWWlVBWmdIdHdaZUpJT0o3V05lR0NLcG5GdW9PbmJnOVowSFZ3?oc=5",
+     "source": "TradingKey",
+     "ts": 1796714564.0,
      "score": 3.0
+    },
+    {
+     "title": "South Korea's KOSPI Rebounds 2% to Close at 5,328; Top 10 Market-Cap Stocks All Rise, LG Energy Solution Jumps 8%",
+     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBSbVE0aWllYmhmc3JoTEd2Tzg3bEp1YTlld3JVc3FmUU9SWEE2aU56T21jQnN1VXE1RjM0UHhLaDZSTllNNWpXcmlCMldNRGRYcjhnSEdjcTAweDg1cmdCaGJOSUsza3VqVTc3RTJfU3hMbG5hTlE?oc=5",
+     "source": "BigGo Finance",
+     "ts": 1796715300.0,
+     "score": 2.0
     },
     {
      "title": "KOSPI closes at 5,328.41 as non-semiconductor stocks lead gains and Samsung, SK hynix rally late",
@@ -777,28 +815,14 @@
      "source": "Invezz",
      "ts": 1796707925.0,
      "score": -2.0
-    },
-    {
-     "title": "South Korean shares rise 1% as bargain hunting lifts KOSPI, LG Energy Solution jumps 7%",
-     "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPVExMX05PMHRhYmdzY2kxTWw2emx4ZzFxcjE2YTBLYTNNSjBzejRhWDNSOVZpcW0zc01IbkFKSnJNM2tMWXpEemVJQTBHX3B0MHhldlFPN19TdnJzZnk3TkFZVkdCa00xSnlqd1Z2WWt6T2FVblU2a0FkVlk3bzFIeWtfWjM2VEgzVHVISXBaUXB0VWdmZnNzNVE5OUdmM19HclFVbzM0SlJhRjFEZ0tGbEg3TE9WcjV0LS1fcGpxeTF5cGtNaWM2VDVvYWJMYnFxcjFYWXRiQ3lEMEJFSk9fcUZ0YWd5cU5oTzhsLUMtSFFuTFE?oc=5",
-     "source": "The Economic Times",
-     "ts": 1796706825.0,
-     "score": 2.0
     }
    ]
   },
   "gold": {
-   "sentiment": -0.042,
-   "count": 166,
+   "sentiment": 0.214,
+   "count": 161,
    "veto": false,
    "top": [
-    {
-     "title": "Indian gold buyers are back as prices crash from Rs 1.8 lakh to Rs 1.25 lakh per 10 gm; fewer wedding sho",
-     "link": "https://news.google.com/rss/articles/CBMihARBVV95cUxNLWpLbFV5WmJfVkpGZGlUaGt4eVFaMnZxZnZrRXNDOTVPX0RPWklzRURHeVRxV0U5VHZOVFZPdXBtNzFXWW93VjEweVh6SkVRZjloUlliTjQ1TWliVEpfV0ZnT2tmT0NKeXdETzgtYmpsTEJ3c09IQlVZQi15NU5qc0hLUVhUaU1DVmZWcEhZYWh4MnV6N1lGZ1BIb2M3d01kOU1ZRFJWdk9UZVcxQkdaYkhLd28zU2pMTEpXSUVEZXRjaXM5OTN3RThqcDl5VVdReGg4clVIQnFNR1JsZFowMzlabXIySnlLaGgxOVN6YndUMnJUc29jUTZmTmJVcUFRMGFzUzlUWFF6d2hJMllWMUtVdU5iSklXeUdScEZlUWpzc2FuaWF3NllOS0xqbjlnUl9zRHlLZE1aeXltVkhfeHlsTXl1Y2k5T0ZFZXo2bTREVjhGTFN4QjkwWkNnb0NScE52Q1VVeGhuVl8wb01lRWE3aFY4VXQ5d1JqR2Y0VDc5TGJQa3hJSlJockhVZl9HZnV0Q0owb2hRbzk3UGdEaDJ0NFdKZVBSLUV5bUloQldHdFJVMEZ5MTJ0MGVlTW5YYzdodDFvRU5jTzJJbmUxMXByNFBXNmJfc3owZ0ZMcnpCSGNFUGhBbDNJbUVybWhadlllalE3SVBIYmJBekRNY1pQckTSAYoEQVVfeXFMTXB0enk4SEk5WU9LcFFPNGtuaENDdWpmci1UQnBrZ0xJS0hQenpZaGVmb0o3T0J2QTIwbEVOOUtCejIyWHZyRXEwMHp5RWM1aFVhNVl6NGphS1VTN2hZMEw4c3RfWlQ4ZjJaeEhsaFJlOXpvY0FzXy1qOUY1N3lUb1Q1NWE1Q2RQeFBtVVNhOVdiWFNMQlVLWFljUnJKY1lCcVVFMEl2ZHJ6SW1BMHlFMi1DMnd3UlgweGpzZGZDV0l1XzVXUkFNWUVxQ0Q4d1BnTExYX0UwZk9wcDltVDBsQkVqSGN2UzNySm1rTHBJckRUN0JzcFpINVpGSllOUnJDd2tfUlNZYXFzWDJkQXBod2NhZGRfTF9HeV9BWmhrZWs2Z1hGbnhJS0h3c1JDSVVSUHNLb3k0UVltZzk5eEQyWmFyQmNqTGdEclNjWFZQMEtsZ1VHTWJKbkg4N21QWmtMeEdFa2pFdzFlcjhrN2lGSmxybFU2dFE2T1RTVmNCUXNPN3BDbFRfQ3lpVm1OV2xJVVdodXlZcU1FMGx2dXEzS3hjQ0FYWndZNzVoaG1USlZxeEdESzF6Z2tUUUVBdzdJLXlUSUZHVDJmMEhxTEtUNWczTTNLRmNfZXhLcHJ0SGJLTkxrTFlYNVJ1aW80ZUFVSlAtUjgyN3VVY2VnSFlfNlhYdmI4RzhtbVZR?oc=5",
-     "source": "The Times of India",
-     "ts": 1796719200.0,
-     "score": -3.0
-    },
     {
      "title": "Gold retreats below $3,800, silver slides as Wall Street selloff deepens - Kitco PM Report",
      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOdDVBQVRnOTBlb2pJampFZ3gySjRBMjVuUjBIc2tyTUFTeGtUVzN5NWFlODNsZExud3VkRVRZeEpzVXM3NEdWQXNIYV8wLTQ4TW5XT2dkTEhteFhhWnByVENOMDlLQldTQzJ4NDJrUGF6Y1V1RXFBMTFYazUtc3BJMU5XNDd1OFJiN0d1UHVCZ3FHazRSQnJtZ29VLTFSckRCQ2lhQTdWenZpai1kY2tNaHpJbnJ5RDBaSVJ0MG9n?oc=5",
@@ -814,10 +838,10 @@
      "score": -3.0
     },
     {
-     "title": "Gold Prices Rise Amid Strong Demand in Market",
-     "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOZk9YNDhsTzNsc3BRNjlVc1dZdHlMZ3p3SHdENDdmZnl1UENEN2RHX2FwaUJ0U3dpXzh2VW9VbVhheDVDaXYwb1Z3OW1QMEl3am54M004THY0LVNBMTc1V3c5MnZUUnllakZaSTN2OHBFbk13RkxYYkt4S3pyNFExNnVNWQ?oc=5",
-     "source": "Kashmir Life",
-     "ts": 1796711282.0,
+     "title": "Gold\u2019s CPI-Day Rallies Rarely Lasted This Year",
+     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOWmd6MzljNEN2TFQxU3RSWEdFMWlDcHVuZTFvUjEzRDhoMVhadEY3Q2swb1NIbUVXV2lSYWR4SjcyaDMzTDhERnRQWmxmZ3o2N0RaallsVVdZU3FyeHBzaXNQd21VMk1vNFg3b1ZrTk0yLUxJRk10clVNcFdZclkyOHlmLXVGMFU2R1ZWMXpqSUNnVlFfTlJrNm1SN1U?oc=5",
+     "source": "FXEmpire",
+     "ts": 1796762303.0,
      "score": 2.0
     },
     {
@@ -828,11 +852,18 @@
      "score": 2.0
     },
     {
-     "title": "Gold Prices Today, December 8, 2026: 24K Rate Rises \u20b9160 per 10 gm from Monday; Titan Gains 1.81%",
-     "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPLV9kNWNhYzdtVWJjQmhOb3pJUnBqMEpxWTF1YmltcTZ0Y21iRTB3cjVFNm16QzlheE9pRzAwdlBzU0xURllQYUxyS3BiVzVjWFVVMF93dHU1R01KUC0wS3N1OU1Da3NGdFZBekRhUTF2dGpUNHZFSUlmTG4tX0lsbzJVX01heFIwT2s5NzRUREJFMG56QVVGWWZJQWJCSERpcUJUcS1BcjAyYmRabHctRVN5djFQR2hpbFRjOHNVSEFOX1dxQXVqSXhuSFEycVpmWGtuRDgwaGgtVXJhZ2RBTmJvV1ltOW16VGdzWG8yUVZNSzZ6UkhSaldR?oc=5",
-     "source": "HDFC Sky",
-     "ts": 1796707466.0,
-     "score": 2.0
+     "title": "Gold drops 1% as investors anticipate Fed rate hike, assess 2027 outlook",
+     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOQk5qamRING5TcDJETTRsMmlDbE80WXBVaGtiWEZxbG5qeHNSWHJ2eFNFRERFdHhDVEtiTng0VXUtVXhzZWJoQ1FuRERWeVh1cXM0dmlsYmJEaDVCaUtERklFQnIzSGE0T2FqTjBJZ2lzYVBJSnJPUEZlWGQ5U0gxYmd6N0RxUm5nUXd0NGhyNGpRVDJYLUxBS0MzRG5xLVU?oc=5",
+     "source": "Crypto Briefing",
+     "ts": 1796666750.0,
+     "score": -2.0
+    },
+    {
+     "title": "Gold Fields drops $26B bid for Australia\u2019s top gold miner",
+     "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOczlPR2tMWjRVaVVnYlJMRm5iMktYb1ZFSkVQSmNxLUZTX3hsdkpvdjYyWEIzd1BYblMzTmRDbWhiRU9fNHVtdXBVRHp2eEdjb1RsSGgyWHlOanMwNXl1eXRQREVKWkRfcTMwT3I4bHJGdXhjbU92NXpPWkxnZFRQWHV4WGllQQ?oc=5",
+     "source": "Mining.com",
+     "ts": 1796764572.0,
+     "score": -1.0
     }
    ]
   }
@@ -843,8 +874,8 @@
    "detail": "10 tokens"
   },
   "news": {
-   "ok": false,
-   "detail": "19 feeds ok, 1 failed"
+   "ok": true,
+   "detail": "20 feeds ok, 0 failed"
   },
   "macro": {
    "ok": true,
@@ -867,8 +898,8 @@
    "detail": "all open positions checked"
   },
   "signals": {
-   "ok": false,
-   "detail": "SNXXB: not enough fresh candles"
+   "ok": true,
+   "detail": "10 tokens scored"
   }
  },
  "equity_curve": [
@@ -1771,6 +1802,15 @@
    "drawdown_pct": "-5.553",
    "benchmark": "6520.56",
    "open_positions": "0"
+  },
+  {
+   "time": "2026-12-09T00:03:50Z",
+   "equity": "9675.54",
+   "cash": "8708.67",
+   "exposure": "966.87",
+   "drawdown_pct": "-5.571",
+   "benchmark": "9397.89",
+   "open_positions": "1"
   }
  ],
  "trades": [
@@ -2080,6 +2120,30 @@
   }
  ],
  "ledger": [
+  {
+   "seq": "79",
+   "time": "2026-12-09T00:03:50Z",
+   "type": "FEE",
+   "symbol": "SOXSB",
+   "qty": "0",
+   "price": "0",
+   "amount": "-0.96770471",
+   "cash_after": "8708.67303888",
+   "trade_id": "T00020",
+   "note": "Entry fee"
+  },
+  {
+   "seq": "78",
+   "time": "2026-12-09T00:03:50Z",
+   "type": "BUY",
+   "symbol": "SOXSB",
+   "qty": "17.77",
+   "price": "54.457215",
+   "amount": "-967.70471055",
+   "cash_after": "8709.64074359",
+   "trade_id": "T00020",
+   "note": "score 71.7 (tech 53.2, news +11.7, macro +6.8); RSI 66.0, ADX 31.1"
+  },
   {
    "seq": "77",
    "time": "2026-12-08T02:06:00Z",
@@ -3005,5 +3069,5 @@
    "note": "Starting paper balance"
   }
  ],
- "ledger_rows": 77
+ "ledger_rows": 79
 }
