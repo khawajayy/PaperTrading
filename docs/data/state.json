@@ -1,11 +1,26 @@
 {
- "cash": 9615.9255584,
- "positions": {},
- "ledger_seq": 81,
- "trade_seq": 20,
+ "cash": 8653.95388253,
+ "positions": {
+  "SOXSB": {
+   "trade_id": "T00021",
+   "qty": 16.47,
+   "entry_price": 58.34916,
+   "entry_time": 1796980124.7771344,
+   "initial_stop": 54.135074155062405,
+   "stop": 54.135074155062405,
+   "atr": 1.685634337975038,
+   "high_water": 58.34916,
+   "entry_fee": 0.9610106652,
+   "entry_score": 57.0,
+   "last_price": 58.3,
+   "last_checked_bar": 1796980200000
+  }
+ },
+ "ledger_seq": 83,
+ "trade_seq": 21,
  "peak_equity": 10246.31295132,
  "day": {
-  "date": "2026-12-10",
+  "date": "2026-12-11",
   "start_equity": 9615.9255584
  },
  "cooldown_until": {
@@ -19,7 +34,7 @@
   "SNDKB": 1796381760.0
  },
  "last_signal_bar": {
-  "SOXSB": 1796770800000,
+  "SOXSB": 1796976000000,
   "PAXG": 1794268800000,
   "XAUT": 1795975200000,
   "MUUB": 1796148000000,
@@ -41,5 +56,5 @@
   "XAUT": 4111.86,
   "PAXG": 4122.14
  },
- "last_equity": 9615.9255584
+ "last_equity": 9614.15488253
 }
