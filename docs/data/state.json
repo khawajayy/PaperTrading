@@ -7,13 +7,13 @@
    "entry_price": 15.515499999999998,
    "entry_time": 1797443679.034514,
    "initial_stop": 14.232843015202345,
-   "stop": 14.232843015202345,
+   "stop": 15.750811618242816,
    "atr": 0.513062793919061,
-   "high_water": 15.515499999999998,
+   "high_water": 17.29,
    "entry_fee": 1.145199055,
    "entry_score": 80.8,
-   "last_price": 15.49,
-   "last_checked_bar": 1797443700000
+   "last_price": 17.06,
+   "last_checked_bar": 1797465300000
   }
  },
  "ledger_seq": 87,
@@ -57,5 +57,5 @@
   "XAUT": 4111.86,
   "PAXG": 4122.14
  },
- "last_equity": 9540.30352555
+ "last_equity": 9656.18522555
 }
