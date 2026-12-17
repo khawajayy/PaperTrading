@@ -7,21 +7,21 @@
    "entry_price": 15.515499999999998,
    "entry_time": 1797443679.034514,
    "initial_stop": 14.232843015202345,
-   "stop": 15.750811618242816,
+   "stop": 16.15081161824282,
    "atr": 0.513062793919061,
-   "high_water": 17.29,
+   "high_water": 17.69,
    "entry_fee": 1.145199055,
    "entry_score": 80.8,
-   "last_price": 17.06,
-   "last_checked_bar": 1797465300000
+   "last_price": 17.4,
+   "last_checked_bar": 1797486000000
   }
  },
  "ledger_seq": 87,
  "trade_seq": 22,
  "peak_equity": 10246.31295132,
  "day": {
-  "date": "2026-12-16",
-  "start_equity": 9543.3308796
+  "date": "2026-12-17",
+  "start_equity": 9681.28062555
  },
  "cooldown_until": {
   "SOXSB": 1797005760.0,
@@ -57,5 +57,5 @@
   "XAUT": 4111.86,
   "PAXG": 4122.14
  },
- "last_equity": 9656.18522555
+ "last_equity": 9681.28062555
 }
