@@ -1,5 +1,5 @@
 {
- "cash": 8396.98662555,
+ "cash": 3311.26840531,
  "positions": {
   "SNXXB": {
    "trade_id": "T00022",
@@ -7,17 +7,59 @@
    "entry_price": 15.515499999999998,
    "entry_time": 1797443679.034514,
    "initial_stop": 14.232843015202345,
-   "stop": 16.96081161824282,
+   "stop": 17.450811618242817,
    "atr": 0.513062793919061,
-   "high_water": 18.5,
+   "high_water": 18.99,
    "entry_fee": 1.145199055,
    "entry_score": 80.8,
-   "last_price": 18.23,
-   "last_checked_bar": 1797511800000
+   "last_price": 18.62,
+   "last_checked_bar": 1797531600000
+  },
+  "KORUB": {
+   "trade_id": "T00023",
+   "qty": 142.11,
+   "entry_price": 6.875495999999999,
+   "entry_time": 1797531685.4077127,
+   "initial_stop": 6.501216034895703,
+   "stop": 6.501216034895703,
+   "atr": 0.14971198604171873,
+   "high_water": 6.875495999999999,
+   "entry_fee": 0.9770767365599999,
+   "entry_score": 75.0,
+   "last_price": 6.86,
+   "last_checked_bar": 1797531900000
+  },
+  "MUUB": {
+   "trade_id": "T00024",
+   "qty": 70.9,
+   "entry_price": 16.53652,
+   "entry_time": 1797531685.4077127,
+   "initial_stop": 15.622818752824768,
+   "stop": 15.622818752824768,
+   "atr": 0.3654804988700922,
+   "high_water": 16.53652,
+   "entry_fee": 1.1724392680000002,
+   "entry_score": 69.8,
+   "last_price": 16.51,
+   "last_checked_bar": 1797531900000
+  },
+  "XAUT": {
+   "trade_id": "T00025",
+   "qty": 0.7923,
+   "entry_price": 3699.5097539999997,
+   "entry_time": 1797531685.4077127,
+   "initial_stop": 3662.792183548968,
+   "stop": 3662.792183548968,
+   "atr": 14.687028180412671,
+   "high_water": 3699.5097539999997,
+   "entry_fee": 2.9311215780942,
+   "entry_score": 64.6,
+   "last_price": 3698.76,
+   "last_checked_bar": 1797531900000
   }
  },
- "ledger_seq": 87,
- "trade_seq": 22,
+ "ledger_seq": 93,
+ "trade_seq": 25,
  "peak_equity": 10246.31295132,
  "day": {
   "date": "2026-12-17",
@@ -36,9 +78,9 @@
  "last_signal_bar": {
   "SOXSB": 1796976000000,
   "PAXG": 1794268800000,
-  "XAUT": 1795975200000,
-  "MUUB": 1796148000000,
-  "KORUB": 1796317200000,
+  "XAUT": 1797526800000,
+  "MUUB": 1797526800000,
+  "KORUB": 1797526800000,
   "MVLLB": 1796317200000,
   "INTCB": 1796317200000,
   "SNDKB": 1796317200000,
@@ -57,5 +99,5 @@
   "XAUT": 4111.86,
   "PAXG": 4122.14
  },
- "last_equity": 9742.54292555
+ "last_equity": 9761.57175331
 }
