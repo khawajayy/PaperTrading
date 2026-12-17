@@ -1,20 +1,6 @@
 {
- "cash": 3311.26840531,
+ "cash": 3639.64943473,
  "positions": {
-  "SNXXB": {
-   "trade_id": "T00022",
-   "qty": 73.81,
-   "entry_price": 15.515499999999998,
-   "entry_time": 1797443679.034514,
-   "initial_stop": 14.232843015202345,
-   "stop": 17.450811618242817,
-   "atr": 0.513062793919061,
-   "high_water": 18.99,
-   "entry_fee": 1.145199055,
-   "entry_score": 80.8,
-   "last_price": 18.62,
-   "last_checked_bar": 1797531600000
-  },
   "KORUB": {
    "trade_id": "T00023",
    "qty": 142.11,
@@ -23,25 +9,11 @@
    "initial_stop": 6.501216034895703,
    "stop": 6.501216034895703,
    "atr": 0.14971198604171873,
-   "high_water": 6.875495999999999,
+   "high_water": 7.09,
    "entry_fee": 0.9770767365599999,
    "entry_score": 75.0,
-   "last_price": 6.86,
-   "last_checked_bar": 1797531900000
-  },
-  "MUUB": {
-   "trade_id": "T00024",
-   "qty": 70.9,
-   "entry_price": 16.53652,
-   "entry_time": 1797531685.4077127,
-   "initial_stop": 15.622818752824768,
-   "stop": 15.622818752824768,
-   "atr": 0.3654804988700922,
-   "high_water": 16.53652,
-   "entry_fee": 1.1724392680000002,
-   "entry_score": 69.8,
-   "last_price": 16.51,
-   "last_checked_bar": 1797531900000
+   "last_price": 6.57,
+   "last_checked_bar": 1797547500000
   },
   "XAUT": {
    "trade_id": "T00025",
@@ -51,15 +23,43 @@
    "initial_stop": 3662.792183548968,
    "stop": 3662.792183548968,
    "atr": 14.687028180412671,
-   "high_water": 3699.5097539999997,
+   "high_water": 3703.22,
    "entry_fee": 2.9311215780942,
    "entry_score": 64.6,
-   "last_price": 3698.76,
-   "last_checked_bar": 1797531900000
+   "last_price": 3683.3,
+   "last_checked_bar": 1797547500000
+  },
+  "MVLLB": {
+   "trade_id": "T00026",
+   "qty": 103.2,
+   "entry_price": 11.171159999999999,
+   "entry_time": 1797547520.5100255,
+   "initial_stop": 10.494421981586726,
+   "stop": 10.494421981586726,
+   "atr": 0.270695207365309,
+   "high_water": 11.171159999999999,
+   "entry_fee": 1.1528637119999998,
+   "entry_score": 63.2,
+   "last_price": 11.14,
+   "last_checked_bar": 1797547800000
+  },
+  "SOXLB": {
+   "trade_id": "T00027",
+   "qty": 22.658,
+   "entry_price": 42.40119,
+   "entry_time": 1797547520.5100255,
+   "initial_stop": 39.329244237802975,
+   "stop": 39.329244237802975,
+   "atr": 1.2287783048788101,
+   "high_water": 42.40119,
+   "entry_fee": 0.9607261630200001,
+   "entry_score": 55.6,
+   "last_price": 42.37,
+   "last_checked_bar": 1797547800000
   }
  },
- "ledger_seq": 93,
- "trade_seq": 25,
+ "ledger_seq": 101,
+ "trade_seq": 27,
  "peak_equity": 10246.31295132,
  "day": {
   "date": "2026-12-17",
@@ -69,7 +69,7 @@
   "SOXSB": 1797005760.0,
   "PAXG": 1794322860.0,
   "XAUT": 1796010060.0,
-  "MUUB": 1796127360.0,
+  "MUUB": 1797562860.0,
   "KORUB": 1796374260.0,
   "MVLLB": 1796374260.0,
   "INTCB": 1796374260.0,
@@ -81,10 +81,11 @@
   "XAUT": 1797526800000,
   "MUUB": 1797526800000,
   "KORUB": 1797526800000,
-  "MVLLB": 1796317200000,
+  "MVLLB": 1797541200000,
   "INTCB": 1796317200000,
   "SNDKB": 1796317200000,
-  "SNXXB": 1797436800000
+  "SNXXB": 1797436800000,
+  "SOXLB": 1797541200000
  },
  "started_at": "2026-11-05T06:50:59Z",
  "benchmark_start": {
@@ -99,5 +100,5 @@
   "XAUT": 4111.86,
   "PAXG": 4122.14
  },
- "last_equity": 9761.57175331
+ "last_equity": 9601.258184729999
 }
