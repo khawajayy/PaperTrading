@@ -1,20 +1,6 @@
 {
- "cash": 5745.54738789,
+ "cash": 6880.10711797,
  "positions": {
-  "MVLLB": {
-   "trade_id": "T00026",
-   "qty": 103.2,
-   "entry_price": 11.171159999999999,
-   "entry_time": 1797547520.5100255,
-   "initial_stop": 10.494421981586726,
-   "stop": 10.494421981586726,
-   "atr": 0.270695207365309,
-   "high_water": 11.33,
-   "entry_fee": 1.1528637119999998,
-   "entry_score": 63.2,
-   "last_price": 11.19,
-   "last_checked_bar": 1797585900000
-  },
   "SOXLB": {
    "trade_id": "T00027",
    "qty": 22.658,
@@ -23,11 +9,11 @@
    "initial_stop": 39.329244237802975,
    "stop": 39.329244237802975,
    "atr": 1.2287783048788101,
-   "high_water": 42.85,
+   "high_water": 43.77,
    "entry_fee": 0.9607261630200001,
    "entry_score": 55.6,
-   "last_price": 42.64,
-   "last_checked_bar": 1797585900000
+   "last_price": 43.12,
+   "last_checked_bar": 1797610200000
   },
   "INTCB": {
    "trade_id": "T00028",
@@ -37,14 +23,14 @@
    "initial_stop": 55.67414519677494,
    "stop": 55.67414519677494,
    "atr": 0.5777599212900252,
-   "high_water": 57.118545,
+   "high_water": 57.72,
    "entry_fee": 1.710529067115,
    "entry_score": 56.6,
-   "last_price": 57.08,
-   "last_checked_bar": 1797586200000
+   "last_price": 57.4,
+   "last_checked_bar": 1797610200000
   }
  },
- "ledger_seq": 107,
+ "ledger_seq": 109,
  "trade_seq": 28,
  "peak_equity": 10246.31295132,
  "day": {
@@ -57,7 +43,7 @@
   "XAUT": 1797588060.0,
   "MUUB": 1797562860.0,
   "KORUB": 1797570360.0,
-  "MVLLB": 1796374260.0,
+  "MVLLB": 1797627960.0,
   "INTCB": 1796374260.0,
   "SNDKB": 1796381760.0
  },
@@ -86,5 +72,5 @@
   "XAUT": 4111.86,
   "PAXG": 4122.14
  },
- "last_equity": 9575.86726789
+ "last_equity": 9576.07787797
 }
