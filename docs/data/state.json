@@ -1,22 +1,7 @@
 {
- "cash": 7874.88546772,
- "positions": {
-  "INTCB": {
-   "trade_id": "T00028",
-   "qty": 29.947,
-   "entry_price": 57.118545,
-   "entry_time": 1797586004.4684346,
-   "initial_stop": 55.67414519677494,
-   "stop": 57.26672023612993,
-   "atr": 0.5777599212900252,
-   "high_water": 59.0,
-   "entry_fee": 1.710529067115,
-   "entry_score": 56.6,
-   "last_price": 58.26,
-   "last_checked_bar": 1797796500000
-  }
- },
- "ledger_seq": 111,
+ "cash": 9613.09421947,
+ "positions": {},
+ "ledger_seq": 113,
  "trade_seq": 28,
  "peak_equity": 10246.31295132,
  "day": {
@@ -40,7 +25,7 @@
   "MUUB": 1797526800000,
   "KORUB": 1797526800000,
   "MVLLB": 1797541200000,
-  "INTCB": 1797580800000,
+  "INTCB": 1797804000000,
   "SNDKB": 1796317200000,
   "SNXXB": 1797436800000,
   "SOXLB": 1797757200000
@@ -58,5 +43,5 @@
   "XAUT": 4111.86,
   "PAXG": 4122.14
  },
- "last_equity": 9619.59768772
+ "last_equity": 9613.09421947
 }
