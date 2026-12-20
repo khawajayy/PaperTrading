@@ -12,8 +12,8 @@
    "high_water": 59.0,
    "entry_fee": 1.710529067115,
    "entry_score": 56.6,
-   "last_price": 58.06,
-   "last_checked_bar": 1797763200000
+   "last_price": 58.16,
+   "last_checked_bar": 1797782400000
   }
  },
  "ledger_seq": 111,
@@ -58,5 +58,5 @@
   "XAUT": 4111.86,
   "PAXG": 4122.14
  },
- "last_equity": 9613.608287719999
+ "last_equity": 9616.60298772
 }
