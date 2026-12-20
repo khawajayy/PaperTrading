@@ -12,8 +12,8 @@
    "high_water": 46.12,
    "entry_fee": 0.9607261630200001,
    "entry_score": 55.6,
-   "last_price": 44.55,
-   "last_checked_bar": 1797724200000
+   "last_price": 44.46,
+   "last_checked_bar": 1797741900000
   },
   "INTCB": {
    "trade_id": "T00028",
@@ -26,16 +26,16 @@
    "high_water": 59.0,
    "entry_fee": 1.710529067115,
    "entry_score": 56.6,
-   "last_price": 58.39,
-   "last_checked_bar": 1797724200000
+   "last_price": 58.28,
+   "last_checked_bar": 1797741900000
   }
  },
  "ledger_seq": 109,
  "trade_seq": 28,
  "peak_equity": 10246.31295132,
  "day": {
-  "date": "2026-12-19",
-  "start_equity": 9667.71340797
+  "date": "2026-12-20",
+  "start_equity": 9632.79295797
  },
  "cooldown_until": {
   "SOXSB": 1797005760.0,
@@ -72,5 +72,5 @@
   "XAUT": 4111.86,
   "PAXG": 4122.14
  },
- "last_equity": 9638.126347970001
+ "last_equity": 9632.79295797
 }
