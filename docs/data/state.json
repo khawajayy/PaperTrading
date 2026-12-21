@@ -1,64 +1,7 @@
 {
- "cash": 4798.88756602,
- "positions": {
-  "SNXXB": {
-   "trade_id": "T00029",
-   "qty": 67.19,
-   "entry_price": 17.167149999999996,
-   "entry_time": 1797830588.4659588,
-   "initial_stop": 16.476259531194525,
-   "stop": 16.476259531194525,
-   "atr": 0.27635618752218755,
-   "high_water": 17.167149999999996,
-   "entry_fee": 1.1534608084999998,
-   "entry_score": 98.1,
-   "last_price": 17.14,
-   "last_checked_bar": 1797830700000
-  },
-  "KORUB": {
-   "trade_id": "T00030",
-   "qty": 139.0,
-   "entry_price": 6.915527999999999,
-   "entry_time": 1797830588.4659588,
-   "initial_stop": 6.6388265687281365,
-   "stop": 6.6388265687281365,
-   "atr": 0.11068057250874497,
-   "high_water": 6.915527999999999,
-   "entry_fee": 0.9612583919999999,
-   "entry_score": 87.2,
-   "last_price": 6.9,
-   "last_checked_bar": 1797830700000
-  },
-  "INTCB": {
-   "trade_id": "T00031",
-   "qty": 32.587,
-   "entry_price": 58.99948499999999,
-   "entry_time": 1797830588.4659588,
-   "initial_stop": 58.16295048389228,
-   "stop": 58.16295048389228,
-   "atr": 0.33461380644308397,
-   "high_water": 58.99948499999999,
-   "entry_fee": 1.9226162176950001,
-   "entry_score": 74.3,
-   "last_price": 58.96,
-   "last_checked_bar": 1797830700000
-  },
-  "SNDKB": {
-   "trade_id": "T00032",
-   "qty": 8.24,
-   "entry_price": 93.696825,
-   "entry_time": 1797830588.4659588,
-   "initial_stop": 91.73194985942318,
-   "stop": 91.73194985942318,
-   "atr": 0.7859500562307299,
-   "high_water": 93.696825,
-   "entry_fee": 0.7720618380000002,
-   "entry_score": 72.6,
-   "last_price": 93.64,
-   "last_checked_bar": 1797830700000
-  }
- },
- "ledger_seq": 121,
+ "cash": 9465.76744663,
+ "positions": {},
+ "ledger_seq": 129,
  "trade_seq": 32,
  "peak_equity": 10246.31295132,
  "day": {
@@ -70,10 +13,11 @@
   "PAXG": 1794322860.0,
   "XAUT": 1797588060.0,
   "MUUB": 1797562860.0,
-  "KORUB": 1797570360.0,
+  "KORUB": 1797886560.0,
   "MVLLB": 1797627960.0,
-  "INTCB": 1796374260.0,
-  "SNDKB": 1796381760.0
+  "INTCB": 1797885060.0,
+  "SNDKB": 1797876360.0,
+  "SNXXB": 1797876360.0
  },
  "last_signal_bar": {
   "SOXSB": 1796976000000,
@@ -100,5 +44,5 @@
   "XAUT": 4111.86,
   "PAXG": 4122.14
  },
- "last_equity": 9602.54728602
+ "last_equity": 9465.76744663
 }
