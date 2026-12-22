@@ -1,34 +1,19 @@
 {
- "cash": 8518.30752778,
- "positions": {
-  "KORUB": {
-   "trade_id": "T00033",
-   "qty": 140.32,
-   "entry_price": 6.745392,
-   "entry_time": 1797892360.9220018,
-   "initial_stop": 6.483425044563459,
-   "stop": 6.483425044563459,
-   "atr": 0.10478678217461633,
-   "high_water": 6.745392,
-   "entry_fee": 0.94651340544,
-   "entry_score": 57.8,
-   "last_price": 6.73,
-   "last_checked_bar": 1797892500000
-  }
- },
- "ledger_seq": 131,
+ "cash": 9424.97074916,
+ "positions": {},
+ "ledger_seq": 133,
  "trade_seq": 33,
  "peak_equity": 10246.31295132,
  "day": {
-  "date": "2026-12-21",
-  "start_equity": 9613.09421947
+  "date": "2026-12-22",
+  "start_equity": 9424.97074916
  },
  "cooldown_until": {
   "SOXSB": 1797005760.0,
   "PAXG": 1794322860.0,
   "XAUT": 1797588060.0,
   "MUUB": 1797562860.0,
-  "KORUB": 1797886560.0,
+  "KORUB": 1797927060.0,
   "MVLLB": 1797627960.0,
   "INTCB": 1797885060.0,
   "SNDKB": 1797876360.0,
@@ -59,5 +44,5 @@
   "XAUT": 4111.86,
   "PAXG": 4122.14
  },
- "last_equity": 9462.66112778
+ "last_equity": 9424.97074916
 }
