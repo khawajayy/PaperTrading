@@ -1,5 +1,5 @@
 {
- "cash": 8481.56792319,
+ "cash": 7350.82863231,
  "positions": {
   "KORUB": {
    "trade_id": "T00034",
@@ -12,12 +12,26 @@
    "high_water": 6.88,
    "entry_fee": 0.9424603655999999,
    "entry_score": 75.0,
-   "last_price": 6.64,
-   "last_checked_bar": 1798106700000
+   "last_price": 6.7,
+   "last_checked_bar": 1798134000000
+  },
+  "SNXXB": {
+   "trade_id": "T00035",
+   "qty": 74.34,
+   "entry_price": 15.195179999999999,
+   "entry_time": 1798134054.1796792,
+   "initial_stop": 14.307121201957138,
+   "stop": 14.307121201957138,
+   "atr": 0.35522351921714435,
+   "high_water": 15.195179999999999,
+   "entry_fee": 1.1296096812000003,
+   "entry_score": 68.4,
+   "last_price": 15.17,
+   "last_checked_bar": 1798134300000
   }
  },
- "ledger_seq": 135,
- "trade_seq": 34,
+ "ledger_seq": 137,
+ "trade_seq": 35,
  "peak_equity": 10246.31295132,
  "day": {
   "date": "2026-12-24",
@@ -43,7 +57,7 @@
   "MVLLB": 1797541200000,
   "INTCB": 1797825600000,
   "SNDKB": 1797825600000,
-  "SNXXB": 1797825600000,
+  "SNXXB": 1798128000000,
   "SOXLB": 1797757200000
  },
  "started_at": "2026-11-05T06:50:59Z",
@@ -59,5 +73,5 @@
   "XAUT": 4111.86,
   "PAXG": 4122.14
  },
- "last_equity": 9405.19192319
+ "last_equity": 9410.53643231
 }
