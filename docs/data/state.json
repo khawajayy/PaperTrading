@@ -12,8 +12,8 @@
    "high_water": 6.88,
    "entry_fee": 0.9424603655999999,
    "entry_score": 75.0,
-   "last_price": 6.65,
-   "last_checked_bar": 1798152300000
+   "last_price": 6.69,
+   "last_checked_bar": 1798167600000
   },
   "SNXXB": {
    "trade_id": "T00035",
@@ -26,16 +26,16 @@
    "high_water": 15.195179999999999,
    "entry_fee": 1.1296096812000003,
    "entry_score": 68.4,
-   "last_price": 14.94,
-   "last_checked_bar": 1798152300000
+   "last_price": 14.95,
+   "last_checked_bar": 1798167600000
   }
  },
  "ledger_seq": 137,
  "trade_seq": 35,
  "peak_equity": 10246.31295132,
  "day": {
-  "date": "2026-12-24",
-  "start_equity": 9410.75592319
+  "date": "2026-12-25",
+  "start_equity": 9392.79063231
  },
  "cooldown_until": {
   "SOXSB": 1797005760.0,
@@ -73,5 +73,5 @@
   "XAUT": 4111.86,
   "PAXG": 4122.14
  },
- "last_equity": 9386.48323231
+ "last_equity": 9392.79063231
 }
