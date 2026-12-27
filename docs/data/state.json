@@ -1,5 +1,5 @@
 {
- "cash": 8247.74787045,
+ "cash": 6374.8162872,
  "positions": {
   "SNXXB": {
    "trade_id": "T00035",
@@ -9,15 +9,29 @@
    "initial_stop": 14.307121201957138,
    "stop": 14.307121201957138,
    "atr": 0.35522351921714435,
-   "high_water": 15.195179999999999,
+   "high_water": 15.31,
    "entry_fee": 1.1296096812000003,
    "entry_score": 68.4,
-   "last_price": 14.97,
-   "last_checked_bar": 1798400100000
+   "last_price": 14.9,
+   "last_checked_bar": 1798414800000
+  },
+  "INTCB": {
+   "trade_id": "T00036",
+   "qty": 33.082,
+   "entry_price": 56.558265,
+   "entry_time": 1798415078.9323153,
+   "initial_stop": 56.19574148910939,
+   "stop": 56.19574148910939,
+   "atr": 0.14500940435624532,
+   "high_water": 56.558265,
+   "entry_fee": 1.8710605227300001,
+   "entry_score": 59.4,
+   "last_price": 56.52,
+   "last_checked_bar": 1798415100000
   }
  },
- "ledger_seq": 139,
- "trade_seq": 35,
+ "ledger_seq": 141,
+ "trade_seq": 36,
  "peak_equity": 10246.31295132,
  "day": {
   "date": "2026-12-27",
@@ -41,7 +55,7 @@
   "MUUB": 1797526800000,
   "KORUB": 1798056000000,
   "MVLLB": 1797541200000,
-  "INTCB": 1797825600000,
+  "INTCB": 1798408800000,
   "SNDKB": 1797825600000,
   "SNXXB": 1798128000000,
   "SOXLB": 1797757200000
@@ -59,5 +73,5 @@
   "XAUT": 4111.86,
   "PAXG": 4122.14
  },
- "last_equity": 9360.617670450001
+ "last_equity": 9352.2769272
 }
