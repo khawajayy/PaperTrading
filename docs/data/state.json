@@ -1,41 +1,12 @@
 {
- "cash": 6374.8162872,
- "positions": {
-  "SNXXB": {
-   "trade_id": "T00035",
-   "qty": 74.34,
-   "entry_price": 15.195179999999999,
-   "entry_time": 1798134054.1796792,
-   "initial_stop": 14.307121201957138,
-   "stop": 14.307121201957138,
-   "atr": 0.35522351921714435,
-   "high_water": 15.31,
-   "entry_fee": 1.1296096812000003,
-   "entry_score": 68.4,
-   "last_price": 14.9,
-   "last_checked_bar": 1798414800000
-  },
-  "INTCB": {
-   "trade_id": "T00036",
-   "qty": 33.082,
-   "entry_price": 56.558265,
-   "entry_time": 1798415078.9323153,
-   "initial_stop": 56.19574148910939,
-   "stop": 56.19574148910939,
-   "atr": 0.14500940435624532,
-   "high_water": 56.558265,
-   "entry_fee": 1.8710605227300001,
-   "entry_score": 59.4,
-   "last_price": 56.52,
-   "last_checked_bar": 1798415100000
-  }
- },
- "ledger_seq": 141,
+ "cash": 9288.5791423,
+ "positions": {},
+ "ledger_seq": 145,
  "trade_seq": 36,
  "peak_equity": 10246.31295132,
  "day": {
-  "date": "2026-12-27",
-  "start_equity": 9361.36107045
+  "date": "2026-12-28",
+  "start_equity": 9288.5791423
  },
  "cooldown_until": {
   "SOXSB": 1797005760.0,
@@ -44,9 +15,9 @@
   "MUUB": 1797562860.0,
   "KORUB": 1798232460.0,
   "MVLLB": 1797627960.0,
-  "INTCB": 1797885060.0,
+  "INTCB": 1798441860.0,
   "SNDKB": 1797876360.0,
-  "SNXXB": 1797876360.0
+  "SNXXB": 1798443360.0
  },
  "last_signal_bar": {
   "SOXSB": 1796976000000,
@@ -73,5 +44,5 @@
   "XAUT": 4111.86,
   "PAXG": 4122.14
  },
- "last_equity": 9352.2769272
+ "last_equity": 9288.5791423
 }
