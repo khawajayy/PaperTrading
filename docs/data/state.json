@@ -1,22 +1,7 @@
 {
- "cash": 8172.8490248,
- "positions": {
-  "SNXXB": {
-   "trade_id": "T00037",
-   "qty": 73.45,
-   "entry_price": 15.175159999999998,
-   "entry_time": 1798639838.4065638,
-   "initial_stop": 14.691203040288212,
-   "stop": 14.691203040288212,
-   "atr": 0.1935827838847143,
-   "high_water": 15.175159999999998,
-   "entry_fee": 1.114615502,
-   "entry_score": 78.7,
-   "last_price": 15.15,
-   "last_checked_bar": 1798640100000
-  }
- },
- "ledger_seq": 147,
+ "cash": 9247.60484986,
+ "positions": {},
+ "ledger_seq": 149,
  "trade_seq": 37,
  "peak_equity": 10246.31295132,
  "day": {
@@ -32,7 +17,7 @@
   "MVLLB": 1797627960.0,
   "INTCB": 1798441860.0,
   "SNDKB": 1797876360.0,
-  "SNXXB": 1798443360.0
+  "SNXXB": 1798662660.0
  },
  "last_signal_bar": {
   "SOXSB": 1796976000000,
@@ -59,5 +44,5 @@
   "XAUT": 4111.86,
   "PAXG": 4122.14
  },
- "last_equity": 9285.6165248
+ "last_equity": 9247.60484986
 }
