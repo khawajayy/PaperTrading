@@ -5,8 +5,8 @@
  "trade_seq": 37,
  "peak_equity": 10246.31295132,
  "day": {
-  "date": "2026-12-30",
-  "start_equity": 9288.5791423
+  "date": "2026-12-31",
+  "start_equity": 9247.60484986
  },
  "cooldown_until": {
   "SOXSB": 1797005760.0,
